@@ -1,4 +1,5 @@
 import { coinTiming } from '../src/features/coin/timing'
+import { pauseBeforeToss } from './coin-clock'
 import { test, expect } from '@playwright/test'
 import { mkdir, writeFile, readFile } from 'node:fs/promises'
 import { viewports, evidence } from './matrix'
@@ -238,7 +239,7 @@ for (const scenario of ['default heads', 'explicit tails', 'reduced motion']) {
     ).toBeNull()
     if (!reduced) {
       await page.clock.install({ time: new Date('2026-12-07T10:00:00Z') })
-      await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 1000))
+      await pauseBeforeToss(page)
     }
     await flip.evaluate((b: HTMLButtonElement) => {
       b.click()

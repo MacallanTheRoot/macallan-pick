@@ -1,4 +1,5 @@
 import { coinTiming } from '../src/features/coin/timing'
+import { pauseBeforeToss } from './coin-clock'
 import { test, expect, type Page } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import { mkdir, readFile } from 'node:fs/promises'
@@ -80,7 +81,7 @@ for (const [width, height] of viewports) {
       await chooseCoinFace(page, width % 100 === 20 ? 0 : 1)
       await shot('coin-toss', '.val-order')
       await page.clock.install()
-      await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 1000))
+      await pauseBeforeToss(page)
       await page.getByRole('button', { name: tr ? 'Yazı tura at' : 'Flip coin' }).click()
       await expect(page.locator('.mint')).toHaveClass(/spinning/)
       const face = width % 100 === 20 ? 'heads' : 'tails'
@@ -132,7 +133,7 @@ for (const [random, face, winner] of [[0, 'heads', 'Protocol'], [1, 'tails', 'Le
     expect((await snapshot(page)).active).toMatchObject({ coin: null, roleA: null, decisions: [] })
     await chooseCoinFace(page, random)
     await page.clock.install({ time: new Date('2026-12-07T10:00:00Z') })
-    await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 1000))
+    await pauseBeforeToss(page)
     await page.getByRole('button', { name: 'Flip coin' }).click()
     await expect(page.locator('.mint')).toHaveClass(/spinning/)
     expect((await snapshot(page)).active.coin).toBe(face)

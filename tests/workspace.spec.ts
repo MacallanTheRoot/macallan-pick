@@ -2,6 +2,7 @@ import { test, expect, type Page } from '@playwright/test'
 import { mkdir, readFile } from 'node:fs/promises'
 import { evidence, viewports } from './matrix'
 import { coinTiming } from '../src/features/coin/timing'
+import { pauseBeforeToss } from './coin-clock'
 const screenshots = () => evidence() + '/cs2'
 async function openSetup(page: Page) {
   await page.goto('./#/cs2')
@@ -311,7 +312,7 @@ test('commits the face before animation; quota errors preserve the session', asy
   await page.getByRole('button', { name: 'Start with this pool' }).click()
   await expect(page.getByRole('button', { name: 'Flip coin' })).toBeVisible()
   await page.clock.install()
-  await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 1000))
+  await pauseBeforeToss(page)
   const result = await page.evaluate(() => {
     const button = document.querySelector<HTMLButtonElement>(
       '.order-board .action',

@@ -4,6 +4,7 @@ import { mkdir, readFile } from 'node:fs/promises'
 import { viewports } from './matrix'
 import assets from '../docs/map-assets.json' with { type: 'json' }
 import { coinTiming } from '../src/features/coin/timing'
+import { pauseBeforeToss } from './coin-clock'
 
 test.use({ actionTimeout: 10_000 })
 
@@ -249,7 +250,7 @@ for (const [width, height] of viewports) {
     await expect(page.locator('[data-coin-design="team"]')).toHaveCount(1)
     await expect(turnTimer(page)).toHaveCount(0)
     await capture('06-coin-ready')
-    await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 1000))
+    await pauseBeforeToss(page)
     await page.getByRole('button', { name: 'Flip coin', exact: true }).click()
     await expect(page.locator('.coin-stage')).toHaveAttribute('data-phase', 'flipping')
     await page.clock.fastForward(coinTiming.reveal)

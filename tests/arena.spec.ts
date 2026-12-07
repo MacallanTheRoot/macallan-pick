@@ -2,6 +2,7 @@ import { test, expect, type Page } from '@playwright/test'
 import { mkdir } from 'node:fs/promises'
 
 import { evidence } from './matrix'
+import { pauseBeforeToss } from './coin-clock'
 const folder = () => evidence() + '/cs2'
 async function teams(page: Page) {
   await page.goto('./#setup/cs2')
@@ -56,7 +57,7 @@ test('the committed face stays hidden through motion and is revealed consistentl
   await page.getByRole('button', { name: 'Start with this pool' }).click()
   await page.emulateMedia({ reducedMotion: 'no-preference' })
   await page.clock.install({ time: new Date('2026-12-07T10:00:00Z') })
-  await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 1000))
+  await pauseBeforeToss(page)
   await page
     .locator('.order-choice .action')
     .evaluate((b: HTMLButtonElement) => {

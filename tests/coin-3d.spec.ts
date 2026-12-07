@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 import { coinTiming } from '../src/features/coin/timing'
+import { pauseBeforeToss } from './coin-clock'
 
 test.describe.configure({ timeout: 60_000 })
 
@@ -22,7 +23,7 @@ async function deterministic(page: Page, heads: boolean) {
 const draws = (page: Page) => page.evaluate(() => Number(sessionStorage.getItem('toss-count')))
 async function freeze(page: Page) {
   await page.clock.install({ time: clockTime })
-  await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 1000))
+  await pauseBeforeToss(page)
 }
 async function leagueCoin(page: Page) {
   await page.goto(base + 'league/quick')
