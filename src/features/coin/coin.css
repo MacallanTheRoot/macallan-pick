@@ -1,0 +1,120 @@
+.coin-stage[data-coin-renderer] {
+  position: relative;
+  isolation: isolate;
+  height: clamp(215px, 31vw, 314px);
+}
+.coin-model {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+.coin-model[data-visible='true'] { opacity: 1; }
+.coin-stage .mint[data-model-visible='true'] { opacity: 0; }
+.coin-stage[data-coin-renderer] .mint.spinning { animation-duration: var(--toss-duration); }
+.league-action .coin-stage[data-coin-renderer] { margin-block: 4px; }
+.league-arena.league-coin-arena { grid-template-columns: minmax(0, 1fr); }
+.league-coin-arena .league-action { width: min(100%, 36rem); margin-inline: auto; }
+.league-coin-arena .face-line { margin-block: 6px 14px; }
+.coin-stage[data-coin-renderer]::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 57%, rgb(137 158 173 / .07), transparent 66%);
+  z-index: -1;
+}
+
+/* The arena keeps the decision in the DOM and reserves the middle for the coin. */
+.coin-arena {
+  --coin-side: clamp(96px, 20%, 185px);
+  --coin-edge: color-mix(in srgb, currentColor 19%, transparent);
+  position: relative;
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  container-type: inline-size;
+}
+.coin-arena .coin-stage[data-coin-renderer] {
+  margin: 0 var(--coin-side);
+  width: auto;
+  height: clamp(204px, 49cqw, 295px);
+  min-height: 0;
+}
+.coin-arena .face-line.coin-assignments {
+  position: absolute;
+  inset-inline: 0;
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  gap: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+.coin-assignments .coin-team {
+  box-sizing: border-box;
+  width: var(--coin-side);
+  min-width: 0;
+  padding: 11px 9px;
+  border: 1px solid var(--coin-edge);
+  border-top: 2px solid color-mix(in srgb, var(--entrant) 48%, transparent);
+  background: color-mix(in srgb, var(--entrant) 7%, transparent);
+  pointer-events: auto;
+}
+.coin-team dt { margin-block-end: 6px; }
+.coin-team dd { display: grid; justify-items: center; gap: 6px; margin: 0; overflow-wrap: anywhere; }
+.coin-team dd strong { line-height: 1.2; }
+.coin-team .emblem { width: 36px; height: 36px; }
+.coin-team input {
+  width: 100%;
+  min-width: 0;
+  min-height: 28px;
+  font: 700 clamp(.82rem, 2.1cqw, 1.12rem) / 1.15 var(--display);
+  text-align: center;
+}
+.coin-team[data-winner='true'] {
+  border-color: color-mix(in srgb, var(--entrant) 80%, transparent);
+  background: color-mix(in srgb, var(--entrant) 17%, transparent);
+  animation: coin-reveal 230ms ease-out;
+}
+@keyframes coin-reveal { from { opacity: .61; } to { opacity: 1; } }
+
+.studio .toss-arena.with-coin { grid-template-columns: minmax(0, 1fr); }
+.toss-arena .toss-display:has(.coin-arena) { width: min(100%, 850px); padding: 12px 16px 4px; margin-inline: auto; background: transparent; }
+.toss-arena.with-coin .coin-actions,
+.has-coin .coin-actions,
+.league-coin-arena .coin-actions,
+.utility-coins { text-align: center; }
+.studio .utility-body.utility-coins { width: min(100%, 720px); }
+.utility-coins > .action,
+.league-coin-arena .coin-actions > .action { justify-self: center; margin-inline: auto; }
+.toss-arena.with-coin .coin-actions { justify-items: center; padding-block-end: 20px; }
+.toss-arena.with-coin .coin-actions .tools { justify-content: center; }
+.val-coin-desk.has-coin { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.val-coin-desk.has-coin .val-coin-middle { grid-area: auto; padding: 0; }
+.val-utility .val-panel:has(.coin-arena) { text-align: center; }
+.val-utility .val-panel:has(.coin-arena) > :is(p, button) { margin-block: 5px; }
+.league-coin-arena .league-action { width: min(100%, 850px); }
+.league-coin-arena .coin-actions > :is(p, button) { margin-block: 4px; }
+
+.coin-history { margin-block-start: 14px; text-align: start; padding: 10px 0; border-top: 1px solid var(--coin-edge, currentColor); }
+.coin-history summary { cursor: pointer; }
+.coin-history label { display: block; margin-block: 8px; }
+.coin-history-counts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.coin-history-counts dt { font-size: .82rem; }
+.coin-history-counts dd { margin: 0; font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.coin-history ol { display: flex; flex-wrap: wrap; padding: 0; margin-block: 8px; gap: 6px; list-style: none; }
+.coin-history li { padding: 2px 5px; border: 1px solid var(--coin-edge, currentColor); font-size: .75rem; }
+
+@container (max-width: 479px) {
+  .coin-arena .face-line.coin-assignments { position: static; grid-row: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .coin-assignments .coin-team { width: auto; padding: 7px 6px; }
+  .coin-team dd { grid-template-columns: auto minmax(0, 1fr); align-items: center; justify-items: start; text-align: start; }
+  .coin-team .emblem { width: 26px; height: 26px; }
+  .coin-team input { text-align: start; }
+  .coin-arena .coin-stage[data-coin-renderer] { margin: 0; height: clamp(190px, 62cqw, 230px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .coin-team[data-winner='true'] { animation: none; }
+}

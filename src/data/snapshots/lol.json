@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "game": "lol",
+  "poolType": "standard",
+  "patchVersion": null,
+  "effectiveDate": "2026-12-07",
+  "lastVerifiedAt": "2026-12-07",
+  "sourceUrls": [
+    "https://static.developer.riotgames.com/docs/lol/maps.json",
+    "https://www.leagueoflegends.com/en-us/how-to-play/"
+  ],
+  "maps": [
+    {
+      "id": "11",
+      "name": "Summoner's Rift"
+    }
+  ]
+}

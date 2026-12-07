@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "game": "valorant",
+  "poolType": "competitive",
+  "patchVersion": "13.08",
+  "effectiveDate": "2026-10-13",
+  "lastVerifiedAt": "2026-12-07",
+  "sourceUrls": [
+    "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-00/",
+    "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-04/",
+    "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-08/",
+    "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-1309/",
+    "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-10/",
+    "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-11/",
+    "https://wiki.playvalorant.com/en-us/Maps"
+  ],
+  "maps": [
+    {
+      "id": "abyss",
+      "name": "Abyss"
+    },
+    {
+      "id": "bind",
+      "name": "Bind"
+    },
+    {
+      "id": "corrode",
+      "name": "Corrode"
+    },
+    {
+      "id": "haven",
+      "name": "Haven"
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus"
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset"
+    },
+    {
+      "id": "summit",
+      "name": "Summit"
+    }
+  ]
+}

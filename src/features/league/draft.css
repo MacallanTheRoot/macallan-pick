@@ -1,0 +1,123 @@
+.champ-arena, .champ-library, .champ-setup, .champ-recap, .champ-broadcast {
+  --champ-panel: #142733;
+  --champ-field: #0c1c26;
+  --champ-line: #405964;
+  --champ-gold: #dec38c;
+  --champ-paper: #eef0e9;
+  --champ-muted: #b8cbd3;
+  color: var(--champ-paper);
+  overflow-wrap: anywhere;
+}
+.league:has(.champ-arena) { max-width: none; }
+.champ-arena, .champ-library { display: grid; gap: 16px; }
+.champ-heading, .champ-turn, .champ-progress, .champ-confirm, .champ-pages {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap;
+}
+.champ-heading { padding: 0 0 12px; border-bottom: 1px solid var(--champ-line); }
+.champ-heading h1, .champ-turn h2 { margin: 0; text-transform: none; }
+.champ-heading a { min-height: 44px; display: inline-flex; align-items: center; }
+.champ-arena .kicker, .champ-library .kicker, .champ-broadcast .kicker {
+  color: var(--champ-gold); font: 600 13px/1.4 'IBM Plex Mono', monospace; text-transform: none; margin: 0 0 4px;
+}
+.champ-arena :is(p,h2,h3), .champ-library p, .champ-entrant :is(p,h2,h3), .champ-broadcast p { margin: 0; }
+.champ-progress, .champ-count, .champ-source { color: var(--champ-muted); font-size: 14px; }
+.champ-turn, .champ-confirm { border: 1px solid var(--champ-line); padding: 12px 16px; background: var(--champ-panel); }
+.champ-turn { border-left: 3px solid var(--champ-gold); }
+.champ-turn .turn-clock { margin: 0; }
+.champ-confirm-turn { display: none; }
+.champ-confirm .action { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
+.champ-phases { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; list-style: none; margin: 0; padding: 0; }
+.champ-phases li { display: flex; justify-content: space-between; gap: 4px; padding: 6px 8px; background: var(--champ-panel); border-top: 2px solid var(--champ-line); font-size: 12px; }
+.champ-phases li[aria-current='step'] { border-top-color: var(--champ-gold); color: var(--champ-gold); }
+.champ-board { display: grid; gap: 8px; grid-template-columns: minmax(165px, .8fr) minmax(0, 2.3fr) minmax(165px, .8fr); align-items: start; }
+.champ-board .champ-entrant:nth-child(1) { grid-column: 1; grid-row: 1; }
+.champ-board .champ-entrant:nth-child(2) { grid-column: 3; grid-row: 1; }
+.champ-board .champ-browser { grid-column: 2; grid-row: 1; }
+.champ-board:not(:has(.champ-browser)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.champ-board:not(:has(.champ-browser)) .champ-entrant:nth-child(2) { grid-column: 2; }
+.champ-team-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.champ-entrant {
+  min-width: 0; background: var(--champ-panel); padding: 12px;
+  border: 1px solid var(--champ-line); border-top: 3px solid var(--champ-line);
+}
+.champ-entrant[data-acting='true'] { border-top-color: var(--champ-gold); }
+.champ-team-name { display: flex; align-items: center; gap: 8px; min-height: 60px; }
+.champ-team-name > div { min-width: 0; }
+.champ-team-name h2 { font: 700 clamp(22px, 2.5vw, 32px)/1 var(--display); text-transform: none; }
+.champ-team-name p { color: #bde2fa; font-size: 12px; margin-top: 4px; }
+.champ-entrant[data-side='red'] .champ-team-name p { color: #fac3c2; }
+.champ-team-name .emblem { width: 42px; height: 42px; flex: 0 0 42px; }
+.champ-entrant h3 { font: 650 13px/1.4 var(--body); text-transform: none; margin-top: 12px; color: var(--champ-muted); }
+.champ-slots { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 4px; }
+.champ-slots li { display: flex; align-items: center; gap: 8px; min-height: 44px; min-width: 0; padding: 4px; border: 1px solid var(--champ-line); background: var(--champ-field); }
+.champ-slots li > span { line-height: 1.2; font-size: 13px; }
+.champ-slots li small { color: var(--champ-muted); font-size: 11px; }
+.champ-slots .champ-role { flex: 1; margin: 0; }
+.champ-slots .champ-role select { margin: 0; min-height: 40px; }
+.champ-slots .champ-portrait, .champ-restrictions li .champ-portrait { width: 32px; height: 32px; flex: 0 0 32px; }
+.champ-bans .champ-portrait { filter: grayscale(.65); }
+.champ-slots .champ-empty { color: var(--champ-muted); font: 600 13px 'IBM Plex Mono', monospace; margin-inline: 6px; }
+.champ-browser { background: var(--champ-panel); border: 1px solid var(--champ-line); padding: 12px; min-width: 0; }
+.champ-filters { display: flex; gap: 8px 12px; flex-wrap: wrap; }
+.champ-filters > label:first-child { flex: 1 1 140px; }
+.champ-filters > label > span { display: flex; align-items: center; gap: 8px; }
+.champ-filters input, .champ-filters select { min-height: 44px; }
+.champ-browser .champ-count { margin: 8px 0; }
+.champ-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 80px), 1fr)); gap: 6px; list-style: none; padding: 0; margin: 0; }
+.champ-library .champ-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 120px), 1fr)); }
+.champ-grid li { min-width: 0; padding: 0; }
+.champ-browser .champ-tile {
+  display: grid; align-content: start; gap: 4px; width: 100%; min-width: 0; height: 100%;
+  padding: 4px; text-align: left; color: var(--champ-paper); background: var(--champ-field);
+  border: 1px solid var(--champ-line); border-radius: 0; font: 600 12px/1.2 var(--body);
+}
+.champ-browser button.champ-tile { margin: 0; }
+.champ-browser button.champ-tile[aria-pressed='true'], .champ-browser button.champ-tile:hover:not(:disabled) { border-color: var(--champ-gold); }
+.champ-tile strong, .champ-tile small { padding-inline: 2px; }
+.champ-tile small { color: var(--champ-muted); font-size: 11px; }
+.champ-browser .champ-tile:disabled { opacity: .78; }
+.champ-tile:disabled .champ-portrait { filter: grayscale(.85) brightness(.7); }
+.champ-tile-art { display: block; position: relative; }
+.champ-portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--champ-line); }
+.champ-fallback { display: grid; place-items: center; color: var(--champ-muted); }
+.champ-selected, .champ-unavailable { position: absolute; bottom: 3px; right: 3px; background: var(--champ-field); color: var(--champ-paper); }
+.champ-selected { color: var(--champ-gold); }
+.champ-pages { margin-top: 12px; font-size: 13px; }
+.champ-pages button { min-height: 44px; }
+.champ-restrictions, .champ-game-review { padding: 8px 12px; border: 1px solid var(--champ-line); background: var(--champ-field); }
+.champ-restrictions summary, .champ-game-review summary { min-height: 44px; align-content: center; cursor: pointer; }
+.champ-restrictions ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 166px), 1fr)); gap: 8px; padding: 0; list-style: none; }
+.champ-restrictions ul li { display: flex; align-items: center; gap: 8px; }
+.champ-restrictions small { display: block; color: var(--champ-muted); }
+.league .champ-check { display: flex; align-items: center; gap: 8px; margin-block: 12px; }
+.league .champ-check input { width: auto; min-height: 0; accent-color: var(--champ-gold, var(--accent)); }
+.champ-broadcast .champ-turn { margin: 12px 0; }
+@media (max-width: 782px) {
+  .champ-board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .champ-board .champ-entrant:nth-child(2) { grid-column: 2; }
+  .champ-board .champ-browser { grid-column: 1 / -1; grid-row: 2; }
+  .champ-board:has(.champ-browser) .champ-slots { display: flex; flex-wrap: wrap; }
+  .champ-board:has(.champ-browser) .champ-slots li { flex: 1 0 24px; min-height: 24px; padding: 2px; }
+  .champ-board:has(.champ-browser) .champ-locked-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .champ-board:has(.champ-browser) .champ-slots .champ-portrait { width: 100%; max-width: 42px; height: auto; flex: 0 1 auto; }
+  .champ-board:has(.champ-browser) .champ-entrant { padding: 8px; }
+}
+@media (max-width: 470px) {
+  .champ-team-name { align-items: start; }
+  .champ-team-name .emblem { width: 30px; height: 30px; flex-basis: 30px; }
+  .champ-team-name h2 { font-size: 23px; }
+  .champ-team-name p { font-size: 11px; }
+  .champ-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .champ-library .champ-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .champ-confirm { padding: 8px; }
+  .champ-confirm:has(button:not(:disabled)) { position: sticky; bottom: 0; z-index: 2; }
+  .champ-confirm-turn { display: block; color: var(--champ-gold); }
+  .champ-phases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .champ-confirm p { font-size: 13px; }
+  .champ-team-pair, .champ-board:not(:has(.champ-browser)) { grid-template-columns: minmax(0, 1fr); }
+  .champ-board:not(:has(.champ-browser)) .champ-entrant:nth-child(2) { grid-column: 1; grid-row: 2; }
+}
+@media print {
+  .champ-entrant, .champ-slots li, .champ-game-review, .champ-restrictions { background: white; color: black; break-inside: avoid; }
+  .champ-recap :is(h3, small, p) { color: #222; }
+}

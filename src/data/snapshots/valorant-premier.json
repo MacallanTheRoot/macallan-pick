@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "game": "valorant",
+  "poolType": "premier",
+  "patchVersion": null,
+  "effectiveDate": "2026-10-21",
+  "lastVerifiedAt": "2026-12-07",
+  "sourceUrls": [
+    "https://x.com/VALORANT/status/2110400239605895330",
+    "https://pbs.twimg.com/media/HUkRiF1aMAAmJ_0.jpg",
+    "https://support.riotgames.com/en-us/valorant/gameplay/premier-playoff-tournaments"
+  ],
+  "maps": [
+    {
+      "id": "bind",
+      "name": "Bind"
+    },
+    {
+      "id": "corrode",
+      "name": "Corrode"
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset"
+    },
+    {
+      "id": "haven",
+      "name": "Haven"
+    },
+    {
+      "id": "summit",
+      "name": "Summit"
+    },
+    {
+      "id": "abyss",
+      "name": "Abyss"
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus"
+    }
+  ]
+}

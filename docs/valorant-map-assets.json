@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "mapId": "abyss",
+      "file": "artifacts/publisher-art/valorant/abyss-360.webp",
+      "title": "Abyss (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6cd773179f7152e9d4d0cd90c008ecf70453b1b0-915x515.jpg?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6cd773179f7152e9d4d0cd90c008ecf70453b1b0-915x515.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#abyss",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 203,
+      "bytes": 4706,
+      "sha256": "7dfa080d5cc0b982a72e344d01ae87fcb855b4cf6f9f576272347512e79f156a"
+    },
+    {
+      "mapId": "abyss",
+      "file": "artifacts/publisher-art/valorant/abyss-720.webp",
+      "title": "Abyss (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6cd773179f7152e9d4d0cd90c008ecf70453b1b0-915x515.jpg?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6cd773179f7152e9d4d0cd90c008ecf70453b1b0-915x515.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#abyss",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 405,
+      "bytes": 13720,
+      "sha256": "87f4c3b9e764576c774b090e340b5d95568fcd6c684319a43ee86181d821e430"
+    },
+    {
+      "mapId": "ascent",
+      "file": "artifacts/publisher-art/valorant/ascent-360.webp",
+      "title": "Ascent (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/233a1c700d77c90abe1334332fea71e4941e1812-914x514.jpg?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/233a1c700d77c90abe1334332fea71e4941e1812-914x514.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#ascent",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 202,
+      "bytes": 10356,
+      "sha256": "c566b6a8e8188b9a1427c18669d9109781131a07bd8fa8d56d11367d4ed8800d"
+    },
+    {
+      "mapId": "ascent",
+      "file": "artifacts/publisher-art/valorant/ascent-720.webp",
+      "title": "Ascent (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/233a1c700d77c90abe1334332fea71e4941e1812-914x514.jpg?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/233a1c700d77c90abe1334332fea71e4941e1812-914x514.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#ascent",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 405,
+      "bytes": 36348,
+      "sha256": "5a0cf5cb78ad32398ae8431e026a40f0a97f1da678ddf0dc862f940d2baa2226"
+    },
+    {
+      "mapId": "bind",
+      "file": "artifacts/publisher-art/valorant/bind-360.webp",
+      "title": "Bind (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/0bbf7253a3ebb3032ec8a4ace1a3d0863c75cff7-914x514.jpg?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/0bbf7253a3ebb3032ec8a4ace1a3d0863c75cff7-914x514.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#bind",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 202,
+      "bytes": 10282,
+      "sha256": "b072df96443442d7e93ed12ccd7b946071307261b328421e5f39cec2cc840726"
+    },
+    {
+      "mapId": "bind",
+      "file": "artifacts/publisher-art/valorant/bind-720.webp",
+      "title": "Bind (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/0bbf7253a3ebb3032ec8a4ace1a3d0863c75cff7-914x514.jpg?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/0bbf7253a3ebb3032ec8a4ace1a3d0863c75cff7-914x514.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#bind",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 405,
+      "bytes": 34196,
+      "sha256": "216066ea0103a2cf034b92976e63e26ace21bb483346a37b0d1fff46de1c6525"
+    },
+    {
+      "mapId": "breeze",
+      "file": "artifacts/publisher-art/valorant/breeze-360.webp",
+      "title": "Breeze (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d400ba74a20ca885d9c85f9a50a7af1510c9bf1-915x515.jpg?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d400ba74a20ca885d9c85f9a50a7af1510c9bf1-915x515.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#breeze",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 203,
+      "bytes": 10378,
+      "sha256": "f4f9c289670547cb51d8ec2e532f3ec5f79866c6834347e23136b4c4f2861ddb"
+    },
+    {
+      "mapId": "breeze",
+      "file": "artifacts/publisher-art/valorant/breeze-720.webp",
+      "title": "Breeze (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d400ba74a20ca885d9c85f9a50a7af1510c9bf1-915x515.jpg?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/2d400ba74a20ca885d9c85f9a50a7af1510c9bf1-915x515.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#breeze",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 405,
+      "bytes": 38438,
+      "sha256": "cc9f7a9cc8c883cdbdd0f283aabc19bb64c496704c6a712edea7d482e9acffe8"
+    },
+    {
+      "mapId": "corrode",
+      "file": "artifacts/publisher-art/valorant/corrode-360.webp",
+      "title": "Corrode (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6e3e66577519c8290d874aa94d82e28aec2ccc3e-915x515.jpg?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6e3e66577519c8290d874aa94d82e28aec2ccc3e-915x515.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#corrode",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 203,
+      "bytes": 12596,
+      "sha256": "50376be8495a5d24acf7bf4ec055ace1405b32f00b9da1dab819277fa04c7f7e"
+    },
+    {
+      "mapId": "corrode",
+      "file": "artifacts/publisher-art/valorant/corrode-720.webp",
+      "title": "Corrode (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6e3e66577519c8290d874aa94d82e28aec2ccc3e-915x515.jpg?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6e3e66577519c8290d874aa94d82e28aec2ccc3e-915x515.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#corrode",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 405,
+      "bytes": 47192,
+      "sha256": "26130b98256761d06359f30af215d85431d0d3cbfbca57042b72eb6f87a5816c"
+    },
+    {
+      "mapId": "fracture",
+      "file": "artifacts/publisher-art/valorant/fracture-360.webp",
+      "title": "Fracture (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/aecf502b1eea8824fd1fa9f8a2450bc5c13f6910-915x515.webp?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/aecf502b1eea8824fd1fa9f8a2450bc5c13f6910-915x515.webp?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#fracture",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 203,
+      "bytes": 14944,
+      "sha256": "1548c710a72d934f657c9b22bd52bd8cb183155c5bd6710bcb9abf6d2ea58dee"
+    },
+    {
+      "mapId": "fracture",
+      "file": "artifacts/publisher-art/valorant/fracture-720.webp",
+      "title": "Fracture (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/aecf502b1eea8824fd1fa9f8a2450bc5c13f6910-915x515.webp?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/aecf502b1eea8824fd1fa9f8a2450bc5c13f6910-915x515.webp?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#fracture",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 405,
+      "bytes": 40446,
+      "sha256": "8b9606eca1a19271991b7225e737286ef9ec6efb616cb0b2d40faec405f6fce4"
+    },
+    {
+      "mapId": "haven",
+      "file": "artifacts/publisher-art/valorant/haven-360.webp",
+      "title": "Haven (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/b52bc228f7f8fd2b891870303c1c4d7284a89d3f-914x514.jpg?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/b52bc228f7f8fd2b891870303c1c4d7284a89d3f-914x514.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#haven",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 202,
+      "bytes": 11882,
+      "sha256": "6a87618f6b123a290bce6ddcba702afe87d363cf6bdfd8572bbd376a0919bb9e"
+    },
+    {
+      "mapId": "haven",
+      "file": "artifacts/publisher-art/valorant/haven-720.webp",
+      "title": "Haven (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/b52bc228f7f8fd2b891870303c1c4d7284a89d3f-914x514.jpg?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/b52bc228f7f8fd2b891870303c1c4d7284a89d3f-914x514.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#haven",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 405,
+      "bytes": 43290,
+      "sha256": "e9ecf8f870e5436b94ea57ad321c8f7582e51d269612eae32c7dba392b454c1f"
+    },
+    {
+      "mapId": "icebox",
+      "file": "artifacts/publisher-art/valorant/icebox-360.webp",
+      "title": "Icebox (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/696094917f45e90323c0ea4a0947707f5ef975fa-1980x1083.jpg?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/696094917f45e90323c0ea4a0947707f5ef975fa-1980x1083.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#icebox",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 197,
+      "bytes": 7648,
+      "sha256": "d930e1655c475335cac138540d92414a2a1391852f902bee57ecdb62c816ef05"
+    },
+    {
+      "mapId": "icebox",
+      "file": "artifacts/publisher-art/valorant/icebox-720.webp",
+      "title": "Icebox (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/696094917f45e90323c0ea4a0947707f5ef975fa-1980x1083.jpg?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/696094917f45e90323c0ea4a0947707f5ef975fa-1980x1083.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#icebox",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 394,
+      "bytes": 22328,
+      "sha256": "902f7a97f2bc56c2d817114db9beb516a758589ed98886ee27b41f875cd6c734"
+    },
+    {
+      "mapId": "lotus",
+      "file": "artifacts/publisher-art/valorant/lotus-360.webp",
+      "title": "Lotus (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/cad0b406c5924614083a8dc9846b0a8746a20bda-703x396.webp?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/cad0b406c5924614083a8dc9846b0a8746a20bda-703x396.webp?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#lotus",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 203,
+      "bytes": 11524,
+      "sha256": "e5d9cbaea36585a055bda6425e32dbf5ba96316883a4062765a96803281092d5"
+    },
+    {
+      "mapId": "lotus",
+      "file": "artifacts/publisher-art/valorant/lotus-720.webp",
+      "title": "Lotus (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/cad0b406c5924614083a8dc9846b0a8746a20bda-703x396.webp?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/cad0b406c5924614083a8dc9846b0a8746a20bda-703x396.webp?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#lotus",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 703,
+      "height": 396,
+      "bytes": 37140,
+      "sha256": "694f4c35a50d334924aa655e068aafb54cd2f2c94e705555b534dc434a129e06"
+    },
+    {
+      "mapId": "pearl",
+      "file": "artifacts/publisher-art/valorant/pearl-360.webp",
+      "title": "Pearl (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/34ba319c99d3d20ef8c6f7b6a61439e207b39247-915x515.webp?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/34ba319c99d3d20ef8c6f7b6a61439e207b39247-915x515.webp?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#pearl",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 203,
+      "bytes": 12512,
+      "sha256": "4e3e20aa9b6cca84bca2fdfd6d7e0af8c003bb3a275fada6a3bd6eeb4a4419b0"
+    },
+    {
+      "mapId": "pearl",
+      "file": "artifacts/publisher-art/valorant/pearl-720.webp",
+      "title": "Pearl (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/34ba319c99d3d20ef8c6f7b6a61439e207b39247-915x515.webp?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/34ba319c99d3d20ef8c6f7b6a61439e207b39247-915x515.webp?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#pearl",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 405,
+      "bytes": 34400,
+      "sha256": "25add95b6b37346df2aec6a5d61e2130b157cddbb15913e0abc4ff25c59de273"
+    },
+    {
+      "mapId": "split",
+      "file": "artifacts/publisher-art/valorant/split-360.webp",
+      "title": "Split (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/a90e310c8023ac6ed718ab9616939fc137ca0507-914x514.jpg?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/a90e310c8023ac6ed718ab9616939fc137ca0507-914x514.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#split",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 202,
+      "bytes": 11042,
+      "sha256": "02f59517f6ee8a893fc0195054b7a03a6af1c66e7982ec088860f3daf1e524aa"
+    },
+    {
+      "mapId": "split",
+      "file": "artifacts/publisher-art/valorant/split-720.webp",
+      "title": "Split (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/a90e310c8023ac6ed718ab9616939fc137ca0507-914x514.jpg?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/a90e310c8023ac6ed718ab9616939fc137ca0507-914x514.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#split",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 405,
+      "bytes": 37386,
+      "sha256": "8c0e388d1099e4b174a80a8b4cbb6715bdf2764e1f6f044d8a839fb184208e76"
+    },
+    {
+      "mapId": "summit",
+      "file": "artifacts/publisher-art/valorant/summit-360.webp",
+      "title": "Summit (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6715415735c30639a1942438701188e68abb6eca-915x515.jpg?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6715415735c30639a1942438701188e68abb6eca-915x515.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#summit",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 203,
+      "bytes": 9108,
+      "sha256": "b84345eddacb38c21f35108cf9b40bdcd0af86dcce6aefc4c9430494a954b3c7"
+    },
+    {
+      "mapId": "summit",
+      "file": "artifacts/publisher-art/valorant/summit-900.webp",
+      "title": "Summit (900px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6715415735c30639a1942438701188e68abb6eca-915x515.jpg?accountingTag=VAL&w=900&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6715415735c30639a1942438701188e68abb6eca-915x515.jpg?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#summit",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 900,
+      "height": 507,
+      "bytes": 33430,
+      "sha256": "ca4dc3374eab08e19f9efe7a20eb5cde55eedd2efeef6f7d0d9845e221df51c9"
+    },
+    {
+      "mapId": "sunset",
+      "file": "artifacts/publisher-art/valorant/sunset-360.webp",
+      "title": "Sunset (360px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/c59a3da3382bf203c6bda22af892834508377ef3-753x424.webp?accountingTag=VAL&w=360&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/c59a3da3382bf203c6bda22af892834508377ef3-753x424.webp?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#sunset",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 360,
+      "height": 203,
+      "bytes": 11122,
+      "sha256": "73f10b9e429a950f6a616bb5eeacbea1d7e2c86c986b2dc672eb855a026b6ec6"
+    },
+    {
+      "mapId": "sunset",
+      "file": "artifacts/publisher-art/valorant/sunset-720.webp",
+      "title": "Sunset (720px)",
+      "category": "VALORANT map photograph",
+      "source": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/c59a3da3382bf203c6bda22af892834508377ef3-753x424.webp?accountingTag=VAL&w=720&fit=max&q=78&fm=webp",
+      "originalSource": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/c59a3da3382bf203c6bda22af892834508377ef3-753x424.webp?accountingTag=VAL",
+      "sourcePage": "https://playvalorant.com/en-us/maps/#sunset",
+      "owner": "Riot Games",
+      "policies": [
+        "https://www.riotgames.com/en/legal",
+        "https://developer.riotgames.com/policies/general"
+      ],
+      "restrictions": "Integrated noncommercial fan-work display and composition under Riot policy; no independent sublicense or standalone distribution.",
+      "status": "Official gallery identity, verified rendition; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "width": 720,
+      "height": 405,
+      "bytes": 30392,
+      "sha256": "77d8fd17678763f865c43fd553f33ff22dad923014b0590adeec4fbb288c1bb1"
+    }
+  ]
+}

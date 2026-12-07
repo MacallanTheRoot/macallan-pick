@@ -1,0 +1,10 @@
+node_modules/
+dist/
+artifacts/
+playwright-report/
+test-results/
+.env*
+!.env.example
+.playwright-mcp/
+scripts/coins/__pycache__/
+design/coins/*.blend1

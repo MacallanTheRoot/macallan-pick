@@ -1,0 +1,909 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-12-07",
+  "maps": [
+    {
+      "id": "de_ancient",
+      "name": "Ancient",
+      "mode": "defusal",
+      "tags": [
+        "active",
+        "competitive",
+        "premier"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1836506165581827",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_ancient_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_ancient.png"
+    },
+    {
+      "id": "de_anubis",
+      "name": "Anubis",
+      "mode": "defusal",
+      "tags": [
+        "active",
+        "competitive",
+        "premier",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1836506165581827",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_anubis_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_anubis.png"
+    },
+    {
+      "id": "de_cache",
+      "name": "Cache",
+      "mode": "defusal",
+      "tags": [
+        "active",
+        "competitive",
+        "premier",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1836506165581827",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_cache_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_cache.png"
+    },
+    {
+      "id": "de_dust2",
+      "name": "Dust II",
+      "mode": "defusal",
+      "tags": [
+        "active",
+        "competitive",
+        "premier",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1836506165581827",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_dust2_1_png.png",
+      "aliases": [
+        "dust2",
+        "dust 2",
+        "d2"
+      ],
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_dust2.png"
+    },
+    {
+      "id": "de_inferno",
+      "name": "Inferno",
+      "mode": "defusal",
+      "tags": [
+        "active",
+        "competitive",
+        "premier",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1836506165581827",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_inferno_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_inferno.png"
+    },
+    {
+      "id": "de_mirage",
+      "name": "Mirage",
+      "mode": "defusal",
+      "tags": [
+        "active",
+        "competitive",
+        "premier",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1836506165581827",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_mirage_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_mirage.png"
+    },
+    {
+      "id": "de_nuke",
+      "name": "Nuke",
+      "mode": "defusal",
+      "tags": [
+        "active",
+        "competitive",
+        "premier",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1836506165581827",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_nuke_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_nuke.png"
+    },
+    {
+      "id": "de_cbble",
+      "name": "Cobblestone",
+      "mode": "defusal",
+      "tags": [
+        "competitive",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/687522235410286587",
+        "https://store.steampowered.com/news/app/730/view/1849827110421976",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt",
+        "https://store.steampowered.com/news/app/730/view/1849827110421973"
+      ],
+      "imageSource": "https://clan.fastly.steamstatic.com/images/3381077/8e96d2f497ad35d8e7919ee24cfc3c97ebde0dff.png",
+      "aliases": [
+        "cobble",
+        "cbble"
+      ],
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_cbble.png"
+    },
+    {
+      "id": "de_vertigo",
+      "name": "Vertigo",
+      "mode": "defusal",
+      "tags": [
+        "competitive",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_vertigo_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_vertigo.png"
+    },
+    {
+      "id": "de_train",
+      "name": "Train",
+      "mode": "defusal",
+      "tags": [
+        "competitive",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_train_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_train.png"
+    },
+    {
+      "id": "de_overpass",
+      "name": "Overpass",
+      "mode": "defusal",
+      "tags": [
+        "competitive",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_overpass_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "de_overpass.png"
+    },
+    {
+      "id": "cs_office",
+      "name": "Office",
+      "mode": "hostage",
+      "tags": [
+        "competitive",
+        "hostage",
+        "casual",
+        "deathmatch"
+      ],
+      "current": true,
+      "sources": [
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/cs_office_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "cs_office.png"
+    },
+    {
+      "id": "cs_italy",
+      "name": "Italy",
+      "mode": "hostage",
+      "tags": [
+        "competitive",
+        "hostage",
+        "casual",
+        "deathmatch"
+      ],
+      "current": true,
+      "sources": [
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/cs_italy_0_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "emblemSource": "cs_italy.png"
+    },
+    {
+      "id": "de_debris",
+      "name": "Debris",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "community"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1836506165581827",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3539217452",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_eldorado",
+      "name": "El Dorado",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "community"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1836506165581827",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3408790618",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_poseidon",
+      "name": "Poseidon",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "community"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1822556746157780",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3522144043",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "ar_baggage",
+      "name": "Baggage",
+      "mode": "arms",
+      "tags": [
+        "arms"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/5589599109259623924",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/ar_baggage_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2"
+    },
+    {
+      "id": "ar_shoots",
+      "name": "Shoots (Day)",
+      "mode": "arms",
+      "tags": [
+        "arms"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/5589599109259623924",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/ar_shoots_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2"
+    },
+    {
+      "id": "ar_pool_day",
+      "name": "Pool Day",
+      "mode": "arms",
+      "tags": [
+        "community",
+        "arms"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/5842939267303687589",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3263935964",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_ancient_night",
+      "name": "Ancient (Night)",
+      "mode": "defusal",
+      "tags": [
+        "variant",
+        "casual",
+        "deathmatch",
+        "retakes"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1808061939350650",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_ancient_night_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2"
+    },
+    {
+      "id": "ar_shoots_night",
+      "name": "Shoots (Night)",
+      "mode": "arms",
+      "tags": [
+        "variant",
+        "arms"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1808061939350650",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/ar_shoots_night_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2"
+    },
+    {
+      "id": "rush_001",
+      "name": "Complex",
+      "mode": "rush",
+      "tags": [
+        "rush"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1844751498216926",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/rush_001_1_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2"
+    },
+    {
+      "id": "de_thera",
+      "name": "Thera",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/5842939267303687589"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3121217565",
+      "aliases": [
+        "santorini"
+      ],
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_mills",
+      "name": "Mills",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/5842939267303687589"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3152430710",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_assembly",
+      "name": "Assembly",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "archived",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/5842939267303687589"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3071005299",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_memento",
+      "name": "Memento",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "archived",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/5842939267303687589"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3165559377",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_basalt",
+      "name": "Basalt",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1783238125194269"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3329258290",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_edin",
+      "name": "Edin",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1783238125194269"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3328169568",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_palais",
+      "name": "Palais",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "archived",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1783238125194269"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3257582863",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_whistle",
+      "name": "Whistle",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "archived",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1783238125194269"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3308613773",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "cs_agency",
+      "name": "Agency",
+      "mode": "hostage",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community",
+        "hostage"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1799088287813512"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3339983232",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_grail",
+      "name": "Grail",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1799088287813512"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3246527710",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_jura",
+      "name": "Jura",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1799088287813512"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3261289969",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_dogtown",
+      "name": "Dogtown",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "archived",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1799088287813512"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3414036782",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_brewery",
+      "name": "Brewery",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "archived",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1799088287813512"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3070290240",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_palacio",
+      "name": "Palacio",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1811772772457461"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3249860053",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_golden",
+      "name": "Golden",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1811772772457461"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3286163323",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_rooftop",
+      "name": "Rooftop",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "archived",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1811772772457461"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3536622725",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_transit",
+      "name": "Transit",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "archived",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1811772772457461"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3542662073",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_warden",
+      "name": "Warden",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1822556746157780"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3256988376",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_stronghold",
+      "name": "Stronghold",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1822556746157780"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3477094554",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "cs_alpine",
+      "name": "Alpine",
+      "mode": "hostage",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community",
+        "hostage"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1822556746157780"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221491619",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_sanctum",
+      "name": "Sanctum",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "archived",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/1822556746157780"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3643331442",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_boulder",
+      "name": "Boulder",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/687522235410286587",
+        "https://store.steampowered.com/news/app/730/view/1836506165581827"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3663186989",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_fachwerk",
+      "name": "Fachwerk",
+      "mode": "defusal",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/687522235410286587",
+        "https://store.steampowered.com/news/app/730/view/1836506165581827"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3442040035",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "cs_shelter",
+      "name": "Shelter",
+      "mode": "hostage",
+      "tags": [
+        "archived",
+        "formerComp",
+        "community",
+        "hostage"
+      ],
+      "current": false,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/687522235410286587",
+        "https://store.steampowered.com/news/app/730/view/1836506165581827"
+      ],
+      "workshop": "https://steamcommunity.com/sharedfiles/filedetails/?id=3737179295",
+      "fallbackReason": "Community image redistribution rights unconfirmed"
+    },
+    {
+      "id": "de_inferno-wingman",
+      "levelId": "de_inferno",
+      "name": "Inferno (Wingman)",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "layout"
+      ],
+      "current": true,
+      "sources": [
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "fallbackReason": "No layout-specific verified view"
+    },
+    {
+      "id": "de_nuke-wingman",
+      "levelId": "de_nuke",
+      "name": "Nuke (Wingman)",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "layout"
+      ],
+      "current": true,
+      "sources": [
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_nuke_2_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "imageView": "CS2 bombsite B within the playable Wingman area"
+    },
+    {
+      "id": "de_cbble-wingman",
+      "levelId": "de_cbble",
+      "name": "Cobblestone (Wingman)",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "layout"
+      ],
+      "current": true,
+      "sources": [
+        "https://store.steampowered.com/news/app/730/view/687522235410286587",
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "fallbackReason": "No layout-specific verified view"
+    },
+    {
+      "id": "de_vertigo-wingman",
+      "levelId": "de_vertigo",
+      "name": "Vertigo (Wingman)",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "layout"
+      ],
+      "current": true,
+      "sources": [
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_vertigo_2_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "imageView": "CS2 bombsite A within the playable Wingman area"
+    },
+    {
+      "id": "de_overpass-wingman",
+      "levelId": "de_overpass",
+      "name": "Overpass (Wingman)",
+      "mode": "wingman",
+      "tags": [
+        "wingman",
+        "layout"
+      ],
+      "current": true,
+      "sources": [
+        "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt"
+      ],
+      "imageSource": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_overpass_2_png.png",
+      "imageOwner": "Valve",
+      "imagePermission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "imageView": "CS2 bombsite B within the playable Wingman area"
+    }
+  ]
+}

@@ -1,0 +1,943 @@
+[
+  {
+    "id": "de_ancient",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_ancient_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_ancient.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 90914,
+        "sha256": "8e4aad706030459ae682ba9fc604b879859192260be8e754e1f74ae833ef2d73"
+      },
+      {
+        "file": "public/maps/thumbs/de_ancient.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 10230,
+        "sha256": "a78244caf53b05fb25bb966875d835afb3f25a2a5123050fa182c01f8408b85d"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_ancient.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_ancient.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 6038,
+        "sha256": "6abcb7d0cbd76bc3553c9f4080ae047b89ae3d5991807a7379866818659f738d"
+      }
+    }
+  },
+  {
+    "id": "de_anubis",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_anubis_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_anubis.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 43148,
+        "sha256": "6891188764a7f90bd4052cf40864839fe74fa60908b9c2b17751183b05223614"
+      },
+      {
+        "file": "public/maps/thumbs/de_anubis.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 5480,
+        "sha256": "9820cbeecb8685b779df1ec6edffa7773590f3d9ec40c506500345081e098347"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_anubis.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_anubis.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2386,
+        "sha256": "6d483a5db75646fc2f7b6c297560d18dbd501bf892080db99b6a6a076c8927ac"
+      }
+    }
+  },
+  {
+    "id": "de_cache",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_cache_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_cache.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 76198,
+        "sha256": "c503e217eb4f492687756744c559156de5f53ced017b301d4cbbf0dd86576a02"
+      },
+      {
+        "file": "public/maps/thumbs/de_cache.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 8048,
+        "sha256": "c582ffe9f304529d788eeb2556adcab1e708abcfa81fe77e35b63149c6608e54"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_cache.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_cache.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 4948,
+        "sha256": "488fbd31edcaa11de1d242920f234e1126f17db65f89ec30b2a61922f4aec5e6"
+      }
+    }
+  },
+  {
+    "id": "de_dust2",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_dust2_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_dust2.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 58224,
+        "sha256": "ea7ce5762fe5ec05cbda441bc7101b1dd98bf24a8e38a3471a17a63c9d82ac42"
+      },
+      {
+        "file": "public/maps/thumbs/de_dust2.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 7102,
+        "sha256": "a8091e4e37b1a12ac03ca026b07f8417e389861e28cf17059fd5943ef7f8bb08"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_dust2.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_dust2.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 5432,
+        "sha256": "0dfd85f910bf52c746de347e8699ebbf84e8c7507a612b1bf945e8b1d21168ab"
+      }
+    }
+  },
+  {
+    "id": "de_inferno",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_inferno_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_inferno.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 76534,
+        "sha256": "a09125fba81635b53f68a6f98fb5bbab9b4385e20627707657ea5137ac56cd40"
+      },
+      {
+        "file": "public/maps/thumbs/de_inferno.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 10634,
+        "sha256": "98226ac8ce7ab723925b940552bd5c39de94d9eba6ee38d7c73bb2f4b53481c3"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_inferno.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_inferno.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 3360,
+        "sha256": "aaa22558bd98289939f1dd3765657ad8fbee4b5ad7c425d8a928e1ae7e4b1d9e"
+      }
+    }
+  },
+  {
+    "id": "de_mirage",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_mirage_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_mirage.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 63186,
+        "sha256": "69e168e2748ad583cb92c5f5d79dd1401c7e4dc668f0ec6f3d42c6f21e26a7f0"
+      },
+      {
+        "file": "public/maps/thumbs/de_mirage.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 8124,
+        "sha256": "c1a7c64c6bab728def9cc6d5bfb47ad62a560b7b81ade38087696a386e7f9eb4"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_mirage.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_mirage.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 4472,
+        "sha256": "9d8eb7d7b77cac0c404bce4d43840a0d0d3b1ec83da13bcc06e26209dc64f0fd"
+      }
+    }
+  },
+  {
+    "id": "de_nuke",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_nuke_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_nuke.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 54050,
+        "sha256": "443026c2e6c4a6dcd32ec0a39def7a93a00b5ea5324e80dc7f5d0f222cd5ca26"
+      },
+      {
+        "file": "public/maps/thumbs/de_nuke.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 7530,
+        "sha256": "47ae1dca54c65896b54966b15bbdf0432b0036f3687e0a5f1756de79c4394ba4"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_nuke.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_nuke.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 5134,
+        "sha256": "f33c2b2907537d0f9dab7f6a76d5c984c5d2f124735415982908ce5cad5ba6c0"
+      }
+    }
+  },
+  {
+    "id": "de_cbble",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://clan.fastly.steamstatic.com/images/3381077/8e96d2f497ad35d8e7919ee24cfc3c97ebde0dff.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_cbble.webp",
+        "width": 800,
+        "height": 448,
+        "bytes": 39886,
+        "sha256": "92c65c6900310ceb696d7b981d7b72f5de9508ca0b11f7b09a2f51ec5a5c6dd6"
+      },
+      {
+        "file": "public/maps/thumbs/de_cbble.webp",
+        "width": 320,
+        "height": 179,
+        "bytes": 6928,
+        "sha256": "6130ccc9482b351798892df976840c8becae2efff71fd00e91e4d809fd194381"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_cbble.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_cbble.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 3922,
+        "sha256": "96877e75fc864af17435a99faf2ecd406133c215175ea16f6d703580d0f503dd"
+      }
+    }
+  },
+  {
+    "id": "de_vertigo",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_vertigo_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_vertigo.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 45652,
+        "sha256": "e3963ad9d382e9c8e5652dfca89f52f4dbc3bbe3fb8a28b4f9dbb2a0377c5e97"
+      },
+      {
+        "file": "public/maps/thumbs/de_vertigo.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 6516,
+        "sha256": "986839e043911d83690da16d49d6df31d3db970d1dd9fe22530f11b007da15ba"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_vertigo.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_vertigo.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 3968,
+        "sha256": "f4558c7dd0faa3298d10c617395ee92ddcdc9d6cf5b7eeb37fc0f659fbbcc933"
+      }
+    }
+  },
+  {
+    "id": "de_train",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_train_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_train.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 45572,
+        "sha256": "ca82c44ee20de9e18a1700a275612c459c6815dc69cc4a9a531bf8ab9aeccb11"
+      },
+      {
+        "file": "public/maps/thumbs/de_train.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 6268,
+        "sha256": "f7894c52e95496d7bd8a3606326115dfc4d0a863291ab213155b0e2ef93c6280"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_train.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_train.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 4106,
+        "sha256": "802f11f83d725117c3ad722af474bfe3b3b257792db0aafb958e61322e56be20"
+      }
+    }
+  },
+  {
+    "id": "de_overpass",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_overpass_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_overpass.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 68024,
+        "sha256": "49cba853823d8a639ef9e4714600b9b2cdfbf2ebeca15109cbcad43247bec068"
+      },
+      {
+        "file": "public/maps/thumbs/de_overpass.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 8270,
+        "sha256": "2f58fbd5c440b41f1b9e451d7d9437b0954d08c9a5a6a36c3eb14df08cd91468"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/de_overpass.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/de_overpass.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 4428,
+        "sha256": "ef13c2a547e84a9b5e72f29a7cdb7f888ff1bc3689139da6b80b12bb96194d0b"
+      }
+    }
+  },
+  {
+    "id": "cs_office",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/cs_office_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/cs_office.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 23822,
+        "sha256": "bc7bbae10fa5e928777a2ad1e24aadf00f22c703ca0eea9a3181a530876d1412"
+      },
+      {
+        "file": "public/maps/thumbs/cs_office.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 3300,
+        "sha256": "1101f34d14ac7db11f803e1822b9425cebdef1bcef871aabd50e6a7511451ca2"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/cs_office.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/cs_office.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 2164,
+        "sha256": "2e223a8488dcc3f3d60605f31af6989a5b08c0e1d4d7bf5c441da9b2980f09ef"
+      }
+    }
+  },
+  {
+    "id": "cs_italy",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/cs_italy_0_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/cs_italy.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 42434,
+        "sha256": "874b39b79a450d40f8a0af281b4e8772b13767a1a2ead9e2d577ca0428702a00"
+      },
+      {
+        "file": "public/maps/thumbs/cs_italy.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 5470,
+        "sha256": "d799b501676104e8262b885fc9b2c93858c87cc678828ec31b19c7486af36127"
+      }
+    ],
+    "emblem": {
+      "status": "verified",
+      "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/cs_italy.png",
+      "owner": "Valve",
+      "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+      "verifiedAt": "2026-12-07",
+      "file": {
+        "file": "public/map-emblems/cs_italy.webp",
+        "width": 96,
+        "height": 96,
+        "bytes": 3984,
+        "sha256": "6d009a930b7dbb573eb83a9954ca6c8a2494de8ddcad79a73f9a4f1fea2b2925"
+      }
+    }
+  },
+  {
+    "id": "de_debris",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3539217452",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_eldorado",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3408790618",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_poseidon",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3522144043",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "ar_baggage",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/ar_baggage_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/ar_baggage.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 40988,
+        "sha256": "efdc94ab2952673a9990e48d50c00aa4ff0bc7f3ff5073bfdabc9410b9902c0d"
+      },
+      {
+        "file": "public/maps/thumbs/ar_baggage.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 5848,
+        "sha256": "5ede2e5ddbc300b7fd41ae558d04e25cc1cc7fff946c61ea7644b9142733b562"
+      }
+    ]
+  },
+  {
+    "id": "ar_shoots",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/ar_shoots_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/ar_shoots.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 90126,
+        "sha256": "aa214b1fb21e4e3d344ca0442c70499ce4a09fd42c3c4d4acd6d7ef0ff975478"
+      },
+      {
+        "file": "public/maps/thumbs/ar_shoots.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 10790,
+        "sha256": "8c59f6d1e80f94ffc9776e17c6120e033070179a3735764764b636b1b6618511"
+      }
+    ]
+  },
+  {
+    "id": "ar_pool_day",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3263935964",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_ancient_night",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_ancient_night_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/de_ancient_night.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 61558,
+        "sha256": "8217814aac064f6621a0d15a5f4bf00d53d32aa8cc2c4eb0e847aef39b5efbf2"
+      },
+      {
+        "file": "public/maps/thumbs/de_ancient_night.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 6262,
+        "sha256": "459546fcea703bd430441451cb16706ee31d8645dc87cbc2937499c056594a96"
+      }
+    ]
+  },
+  {
+    "id": "ar_shoots_night",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/ar_shoots_night_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/ar_shoots_night.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 68974,
+        "sha256": "0f4eaa3dc773d2eeded247e109c9a7c2c2372e4bb48fedae67244b79ab552e03"
+      },
+      {
+        "file": "public/maps/thumbs/ar_shoots_night.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 6904,
+        "sha256": "cc7771b09c538eebc23038e2eae99d24df01d2ab7986f8a0eeacb69c729a0f05"
+      }
+    ]
+  },
+  {
+    "id": "rush_001",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/rush_001_1_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "files": [
+      {
+        "file": "public/maps/rush_001.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 70916,
+        "sha256": "d341290202a998ff60ef94934d924166756da095fb0c7f3cea2fa40d715ea374"
+      },
+      {
+        "file": "public/maps/thumbs/rush_001.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 7590,
+        "sha256": "fd9c0a19d7133df31f571c29ebe9a224a03ba395b54b15423b44e96d8bcebde1"
+      }
+    ]
+  },
+  {
+    "id": "de_thera",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3121217565",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_mills",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3152430710",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_assembly",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3071005299",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_memento",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3165559377",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_basalt",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3329258290",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_edin",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3328169568",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_palais",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3257582863",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_whistle",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3308613773",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "cs_agency",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3339983232",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_grail",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3246527710",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_jura",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3261289969",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_dogtown",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3414036782",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_brewery",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3070290240",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_palacio",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3249860053",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_golden",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3286163323",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_rooftop",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3536622725",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_transit",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3542662073",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_warden",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3256988376",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_stronghold",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3477094554",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "cs_alpine",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3221491619",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_sanctum",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3643331442",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_boulder",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3663186989",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_fachwerk",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3442040035",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "cs_shelter",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://steamcommunity.com/sharedfiles/filedetails/?id=3737179295",
+    "status": "withheld",
+    "reason": "Community image redistribution rights unconfirmed"
+  },
+  {
+    "id": "de_inferno-wingman",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://github.com/SteamTracking/GameTracking-CS2/blob/66514f5591c6e285d1167e3da7884447873e5d11/game/csgo/pak01_dir/gamemodes.txt",
+    "status": "withheld",
+    "reason": "No layout-specific verified view"
+  },
+  {
+    "id": "de_nuke-wingman",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_nuke_2_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "view": "CS2 bombsite B within the playable Wingman area",
+    "files": [
+      {
+        "file": "public/maps/de_nuke-wingman.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 74724,
+        "sha256": "a13575d1894ed4deed3cd620dc9a687fce64fd61d175aea448e275dec4bf1ede"
+      },
+      {
+        "file": "public/maps/thumbs/de_nuke-wingman.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 11796,
+        "sha256": "fcb407b3bbdc3161aca37af2e6bcbb97c010c4189782cdbfe948207df67fe839"
+      }
+    ]
+  },
+  {
+    "id": "de_cbble-wingman",
+    "verifiedAt": "2026-12-07",
+    "candidateSource": "https://store.steampowered.com/news/app/730/view/687522235410286587",
+    "status": "withheld",
+    "reason": "No layout-specific verified view"
+  },
+  {
+    "id": "de_vertigo-wingman",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_vertigo_2_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "view": "CS2 bombsite A within the playable Wingman area",
+    "files": [
+      {
+        "file": "public/maps/de_vertigo-wingman.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 54080,
+        "sha256": "dbe057016db42c2d05f00c6f844bfc757cf8c15713dbb23a0918499edd837342"
+      },
+      {
+        "file": "public/maps/thumbs/de_vertigo-wingman.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 9370,
+        "sha256": "0072ed428a85122cf93a9213b07fee12c20fb6eac09251fac7b5af313f4c41a5"
+      }
+    ]
+  },
+  {
+    "id": "de_overpass-wingman",
+    "verifiedAt": "2026-12-07",
+    "status": "verified",
+    "category": "CS2 map photograph and thumbnail",
+    "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+    "source": "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/f187cf861fe87e08e4292349904ddebac905fa9a/images/thumbs/de_overpass_2_png.png",
+    "owner": "Valve",
+    "permission": "https://store.steampowered.com/subscriber_agreement/#2",
+    "view": "CS2 bombsite B within the playable Wingman area",
+    "files": [
+      {
+        "file": "public/maps/de_overpass-wingman.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 58752,
+        "sha256": "661ba9bd6671f8608257f3e41d41cfa9aaba67a2d2c038d604be935a3ae09382"
+      },
+      {
+        "file": "public/maps/thumbs/de_overpass-wingman.webp",
+        "width": 320,
+        "height": 180,
+        "bytes": 8744,
+        "sha256": "c3cebbcad9cf157559a82660e59e2334d10a7591c5e4f18323ca80cb872802f7"
+      }
+    ]
+  }
+]

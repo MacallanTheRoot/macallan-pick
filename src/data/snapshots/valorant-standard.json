@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "game": "valorant",
+  "poolType": "standard",
+  "patchVersion": "13.00",
+  "effectiveDate": "2026-06-23",
+  "lastVerifiedAt": "2026-12-07",
+  "sourceUrls": [
+    "https://playvalorant.com/en-us/maps/",
+    "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-00/"
+  ],
+  "maps": [
+    {
+      "id": "abyss",
+      "name": "Abyss"
+    },
+    {
+      "id": "ascent",
+      "name": "Ascent"
+    },
+    {
+      "id": "bind",
+      "name": "Bind"
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze"
+    },
+    {
+      "id": "corrode",
+      "name": "Corrode"
+    },
+    {
+      "id": "fracture",
+      "name": "Fracture"
+    },
+    {
+      "id": "haven",
+      "name": "Haven"
+    },
+    {
+      "id": "icebox",
+      "name": "Icebox"
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus"
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl"
+    },
+    {
+      "id": "split",
+      "name": "Split"
+    },
+    {
+      "id": "summit",
+      "name": "Summit"
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset"
+    }
+  ]
+}

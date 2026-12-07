@@ -1,0 +1,3132 @@
+{
+  "schemaVersion": 1,
+  "version": "16.20.1",
+  "verifiedAt": "2026-12-07T14:07:05.740Z",
+  "sources": [
+    "https://ddragon.leagueoflegends.com/api/versions.json",
+    "https://ddragon.leagueoflegends.com/cdn/16.20.1/data/en_US/champion.json",
+    "https://ddragon.leagueoflegends.com/cdn/16.20.1/data/tr_TR/champion.json"
+  ],
+  "owner": "Riot Games",
+  "policies": [
+    "https://www.riotgames.com/en/legal",
+    "https://developer.riotgames.com/docs/lol#data-dragon",
+    "https://developer.riotgames.com/policies/general"
+  ],
+  "champions": [
+    {
+      "id": "1",
+      "token": "Annie",
+      "names": {
+        "en_US": "Annie",
+        "tr_TR": "Annie"
+      },
+      "titles": {
+        "en_US": "the Dark Child",
+        "tr_TR": "Şeytan Çekici"
+      },
+      "portrait": {
+        "file": "Annie.png",
+        "size": 128,
+        "bytes": 30267,
+        "sha256": "97720fcc698033b18382e7475800d4aac6c436712d997d99df4a0ae99f6829e2"
+      }
+    },
+    {
+      "id": "2",
+      "token": "Olaf",
+      "names": {
+        "en_US": "Olaf",
+        "tr_TR": "Olaf"
+      },
+      "titles": {
+        "en_US": "the Berserker",
+        "tr_TR": "Başıbozuk"
+      },
+      "portrait": {
+        "file": "Olaf.png",
+        "size": 128,
+        "bytes": 30509,
+        "sha256": "17d439590f461a2d4d5bdacd33d4d2c31009ea8f57b46a6a427b0db96f6bd0ab"
+      }
+    },
+    {
+      "id": "3",
+      "token": "Galio",
+      "names": {
+        "en_US": "Galio",
+        "tr_TR": "Galio"
+      },
+      "titles": {
+        "en_US": "the Colossus",
+        "tr_TR": "Heybetli Muhafız"
+      },
+      "portrait": {
+        "file": "Galio.png",
+        "size": 128,
+        "bytes": 24739,
+        "sha256": "25b4acea5a0d8d2b4de819e62fbf7e7bb4afdb94e0d18e8896cb28112a13dc3f"
+      }
+    },
+    {
+      "id": "4",
+      "token": "TwistedFate",
+      "names": {
+        "en_US": "Twisted Fate",
+        "tr_TR": "Twisted Fate"
+      },
+      "titles": {
+        "en_US": "the Card Master",
+        "tr_TR": "İskambil Ustası"
+      },
+      "portrait": {
+        "file": "TwistedFate.png",
+        "size": 128,
+        "bytes": 24949,
+        "sha256": "5f5944763b0d7c8fc68edad413a908799e2cfcae8a850a6ff746a16afc553670"
+      }
+    },
+    {
+      "id": "5",
+      "token": "XinZhao",
+      "names": {
+        "en_US": "Xin Zhao",
+        "tr_TR": "Xin Zhao"
+      },
+      "titles": {
+        "en_US": "the Seneschal of Demacia",
+        "tr_TR": "Demacia'nın Hizmetkârı"
+      },
+      "portrait": {
+        "file": "XinZhao.png",
+        "size": 128,
+        "bytes": 35410,
+        "sha256": "f70e9570c60a33328b4e0c0437bcb33cc2320056ba0724e0279e553436da5667"
+      }
+    },
+    {
+      "id": "6",
+      "token": "Urgot",
+      "names": {
+        "en_US": "Urgot",
+        "tr_TR": "Urgot"
+      },
+      "titles": {
+        "en_US": "the Dreadnought",
+        "tr_TR": "Dehşet Makinesi"
+      },
+      "portrait": {
+        "file": "Urgot.png",
+        "size": 128,
+        "bytes": 25786,
+        "sha256": "35d3f774ca9b1430aa32fcacb9add8daa7cecb51411985a178e0d72d5571ec3d"
+      }
+    },
+    {
+      "id": "7",
+      "token": "Leblanc",
+      "names": {
+        "en_US": "LeBlanc",
+        "tr_TR": "LeBlanc"
+      },
+      "titles": {
+        "en_US": "the Deceiver",
+        "tr_TR": "Hilekâr"
+      },
+      "portrait": {
+        "file": "Leblanc.png",
+        "size": 128,
+        "bytes": 36027,
+        "sha256": "e48b97ce2451c37d4e4a747b37663bd1095730b4182b2805f397f60fd12c7c5d"
+      }
+    },
+    {
+      "id": "8",
+      "token": "Vladimir",
+      "names": {
+        "en_US": "Vladimir",
+        "tr_TR": "Vladimir"
+      },
+      "titles": {
+        "en_US": "the Crimson Reaper",
+        "tr_TR": "Kızıl Ölüm"
+      },
+      "portrait": {
+        "file": "Vladimir.png",
+        "size": 128,
+        "bytes": 24626,
+        "sha256": "eebcd73ab4ba404c4c5b45b7665e5f31399515402b36d9ff8953bb02d4d4c0b3"
+      }
+    },
+    {
+      "id": "9",
+      "token": "Fiddlesticks",
+      "names": {
+        "en_US": "Fiddlesticks",
+        "tr_TR": "Fiddlesticks"
+      },
+      "titles": {
+        "en_US": "the Ancient Fear",
+        "tr_TR": "Kadim Dehşet"
+      },
+      "portrait": {
+        "file": "Fiddlesticks.png",
+        "size": 128,
+        "bytes": 27884,
+        "sha256": "681544df2412f89a96052e835abe3327cfdd73801868aad20d07576a8157cc32"
+      }
+    },
+    {
+      "id": "10",
+      "token": "Kayle",
+      "names": {
+        "en_US": "Kayle",
+        "tr_TR": "Kayle"
+      },
+      "titles": {
+        "en_US": "the Righteous",
+        "tr_TR": "Adaletin Kılıcı"
+      },
+      "portrait": {
+        "file": "Kayle.png",
+        "size": 128,
+        "bytes": 24103,
+        "sha256": "63dd90ebddcf8fcda57aa20f6f6b490ceea0958a45f9411946d4b9bd0d1293c6"
+      }
+    },
+    {
+      "id": "11",
+      "token": "MasterYi",
+      "names": {
+        "en_US": "Master Yi",
+        "tr_TR": "Master Yi"
+      },
+      "titles": {
+        "en_US": "the Wuju Bladesman",
+        "tr_TR": "Wuju Üstadı"
+      },
+      "portrait": {
+        "file": "MasterYi.png",
+        "size": 128,
+        "bytes": 29421,
+        "sha256": "1c23534926a7956a260591fb3cee8f38cb6de3d9d4f064fe93fb88c8f76b1b66"
+      }
+    },
+    {
+      "id": "12",
+      "token": "Alistar",
+      "names": {
+        "en_US": "Alistar",
+        "tr_TR": "Alistar"
+      },
+      "titles": {
+        "en_US": "the Minotaur",
+        "tr_TR": "Minotor"
+      },
+      "portrait": {
+        "file": "Alistar.png",
+        "size": 128,
+        "bytes": 28116,
+        "sha256": "a1b9e0dc85d186fea8b7eccb91b7dc770ea6d3c5d5b53d9698cdf33524879259"
+      }
+    },
+    {
+      "id": "13",
+      "token": "Ryze",
+      "names": {
+        "en_US": "Ryze",
+        "tr_TR": "Ryze"
+      },
+      "titles": {
+        "en_US": "the Rune Mage",
+        "tr_TR": "Rün Büyücüsü"
+      },
+      "portrait": {
+        "file": "Ryze.png",
+        "size": 128,
+        "bytes": 25185,
+        "sha256": "abb747c8b8402625d4cc6b5b3c48950b192823216532c74f26d4b5ccf8851290"
+      }
+    },
+    {
+      "id": "14",
+      "token": "Sion",
+      "names": {
+        "en_US": "Sion",
+        "tr_TR": "Sion"
+      },
+      "titles": {
+        "en_US": "The Undead Juggernaut",
+        "tr_TR": "Ölü Dev"
+      },
+      "portrait": {
+        "file": "Sion.png",
+        "size": 128,
+        "bytes": 26066,
+        "sha256": "4908e30a48ec3cbdb080de1667833e2d018ea03fb296e9760066a46793adb528"
+      }
+    },
+    {
+      "id": "15",
+      "token": "Sivir",
+      "names": {
+        "en_US": "Sivir",
+        "tr_TR": "Sivir"
+      },
+      "titles": {
+        "en_US": "the Battle Mistress",
+        "tr_TR": "Savaş Hanımı"
+      },
+      "portrait": {
+        "file": "Sivir.png",
+        "size": 128,
+        "bytes": 28166,
+        "sha256": "dd8642cd3fb6df0d85d1837dc94c7128e4292554a93451081a5537d0b888172b"
+      }
+    },
+    {
+      "id": "16",
+      "token": "Soraka",
+      "names": {
+        "en_US": "Soraka",
+        "tr_TR": "Soraka"
+      },
+      "titles": {
+        "en_US": "the Starchild",
+        "tr_TR": "Yıldız Çocuk"
+      },
+      "portrait": {
+        "file": "Soraka.png",
+        "size": 128,
+        "bytes": 31969,
+        "sha256": "ca2774023350198da7025b950c85be65e3506e2f40947ca4151f0e8df4a8be15"
+      }
+    },
+    {
+      "id": "17",
+      "token": "Teemo",
+      "names": {
+        "en_US": "Teemo",
+        "tr_TR": "Teemo"
+      },
+      "titles": {
+        "en_US": "the Swift Scout",
+        "tr_TR": "Çevik İzci"
+      },
+      "portrait": {
+        "file": "Teemo.png",
+        "size": 128,
+        "bytes": 21456,
+        "sha256": "bbf4b7238b1f62dc02b39208db764588d18a712a7ea96205f5932730c08a62ee"
+      }
+    },
+    {
+      "id": "18",
+      "token": "Tristana",
+      "names": {
+        "en_US": "Tristana",
+        "tr_TR": "Tristana"
+      },
+      "titles": {
+        "en_US": "the Yordle Gunner",
+        "tr_TR": "Yaman Topçu"
+      },
+      "portrait": {
+        "file": "Tristana.png",
+        "size": 128,
+        "bytes": 30313,
+        "sha256": "9f46e6dd9d49bf8fd2c6dc7397fa4badb35bf0f355334301782c7f9e13f00aa5"
+      }
+    },
+    {
+      "id": "19",
+      "token": "Warwick",
+      "names": {
+        "en_US": "Warwick",
+        "tr_TR": "Warwick"
+      },
+      "titles": {
+        "en_US": "the Uncaged Wrath of Zaun",
+        "tr_TR": "Zaun'un Kafes Kaçkını Belası"
+      },
+      "portrait": {
+        "file": "Warwick.png",
+        "size": 128,
+        "bytes": 24895,
+        "sha256": "f5df0cb82ea9fba63308254d04d68307c09d1b17b1a28426d1550da39d9c79b8"
+      }
+    },
+    {
+      "id": "20",
+      "token": "Nunu",
+      "names": {
+        "en_US": "Nunu & Willump",
+        "tr_TR": "Nunu ve Willump"
+      },
+      "titles": {
+        "en_US": "the Boy and His Yeti",
+        "tr_TR": "Ayrılmaz İkili"
+      },
+      "portrait": {
+        "file": "Nunu.png",
+        "size": 128,
+        "bytes": 27502,
+        "sha256": "dab4f686598e93d0d430db32d824a98f34b5a0055331a654c84ea3759fe6ed6a"
+      }
+    },
+    {
+      "id": "21",
+      "token": "MissFortune",
+      "names": {
+        "en_US": "Miss Fortune",
+        "tr_TR": "Miss Fortune"
+      },
+      "titles": {
+        "en_US": "the Bounty Hunter",
+        "tr_TR": "Ödül Avcısı"
+      },
+      "portrait": {
+        "file": "MissFortune.png",
+        "size": 128,
+        "bytes": 25963,
+        "sha256": "a8c3048bfb76b4e8b34e00193ed2febe69669918055ffda835ddb24905588733"
+      }
+    },
+    {
+      "id": "22",
+      "token": "Ashe",
+      "names": {
+        "en_US": "Ashe",
+        "tr_TR": "Ashe"
+      },
+      "titles": {
+        "en_US": "the Frost Archer",
+        "tr_TR": "Ayaz Okçu"
+      },
+      "portrait": {
+        "file": "Ashe.png",
+        "size": 128,
+        "bytes": 32121,
+        "sha256": "423666bdb0685355be4576f78eb6406fd49469b4f6e9f780f1c5eb4349fed91f"
+      }
+    },
+    {
+      "id": "23",
+      "token": "Tryndamere",
+      "names": {
+        "en_US": "Tryndamere",
+        "tr_TR": "Tryndamere"
+      },
+      "titles": {
+        "en_US": "the Barbarian King",
+        "tr_TR": "Barbar Kral"
+      },
+      "portrait": {
+        "file": "Tryndamere.png",
+        "size": 128,
+        "bytes": 31840,
+        "sha256": "e715ed3a7eb5f3a0dcfb6da2a9c8ae05d9c197ef514f959d5a94bff38d4dff48"
+      }
+    },
+    {
+      "id": "24",
+      "token": "Jax",
+      "names": {
+        "en_US": "Jax",
+        "tr_TR": "Jax"
+      },
+      "titles": {
+        "en_US": "Grandmaster at Arms",
+        "tr_TR": "Silah Ustası"
+      },
+      "portrait": {
+        "file": "Jax.png",
+        "size": 128,
+        "bytes": 27107,
+        "sha256": "441e8d865d461bc338a2d2d5a2a09f6151bbfdb4795ec8b59e66ee8654eebcca"
+      }
+    },
+    {
+      "id": "25",
+      "token": "Morgana",
+      "names": {
+        "en_US": "Morgana",
+        "tr_TR": "Morgana"
+      },
+      "titles": {
+        "en_US": "the Fallen",
+        "tr_TR": "Istırabın Kanatları"
+      },
+      "portrait": {
+        "file": "Morgana.png",
+        "size": 128,
+        "bytes": 26025,
+        "sha256": "bd170027904c2e5a354e53dca0f5d50516a4f3d60a4fbb0c286c9eb32d8d8954"
+      }
+    },
+    {
+      "id": "26",
+      "token": "Zilean",
+      "names": {
+        "en_US": "Zilean",
+        "tr_TR": "Zilean"
+      },
+      "titles": {
+        "en_US": "the Chronokeeper",
+        "tr_TR": "Zaman Bekçisi"
+      },
+      "portrait": {
+        "file": "Zilean.png",
+        "size": 128,
+        "bytes": 32671,
+        "sha256": "07c45f7285e5d741f17ebdc07889971c46c67f09846fdb9a3f0f0123aedd8850"
+      }
+    },
+    {
+      "id": "27",
+      "token": "Singed",
+      "names": {
+        "en_US": "Singed",
+        "tr_TR": "Singed"
+      },
+      "titles": {
+        "en_US": "the Mad Chemist",
+        "tr_TR": "Deli Kimyager"
+      },
+      "portrait": {
+        "file": "Singed.png",
+        "size": 128,
+        "bytes": 27610,
+        "sha256": "0429cad926e909454d99f3286b091a143780b87f67f867b54ab4ee152bdbec99"
+      }
+    },
+    {
+      "id": "28",
+      "token": "Evelynn",
+      "names": {
+        "en_US": "Evelynn",
+        "tr_TR": "Evelynn"
+      },
+      "titles": {
+        "en_US": "Agony's Embrace",
+        "tr_TR": "Azabın Kucağı"
+      },
+      "portrait": {
+        "file": "Evelynn.png",
+        "size": 128,
+        "bytes": 27174,
+        "sha256": "7b09f45c7350fe57217f6833fb97427ea6cc8312b902f7fb8bbbf2a6d5c2f506"
+      }
+    },
+    {
+      "id": "29",
+      "token": "Twitch",
+      "names": {
+        "en_US": "Twitch",
+        "tr_TR": "Twitch"
+      },
+      "titles": {
+        "en_US": "the Plague Rat",
+        "tr_TR": "Veba Getiren"
+      },
+      "portrait": {
+        "file": "Twitch.png",
+        "size": 128,
+        "bytes": 28474,
+        "sha256": "823c7394b6cdc9fcc0b70f0e71578d8fbe1f06533e1010aa7785ebae4d1209ad"
+      }
+    },
+    {
+      "id": "30",
+      "token": "Karthus",
+      "names": {
+        "en_US": "Karthus",
+        "tr_TR": "Karthus"
+      },
+      "titles": {
+        "en_US": "the Deathsinger",
+        "tr_TR": "Ölümşakıyan"
+      },
+      "portrait": {
+        "file": "Karthus.png",
+        "size": 128,
+        "bytes": 28743,
+        "sha256": "2b7015e102317b52900f9c69adfe462426301ac0f62c54502fdeae518d30392e"
+      }
+    },
+    {
+      "id": "31",
+      "token": "Chogath",
+      "names": {
+        "en_US": "Cho'Gath",
+        "tr_TR": "Cho'Gath"
+      },
+      "titles": {
+        "en_US": "the Terror of the Void",
+        "tr_TR": "Hiçlik'in Dehşeti"
+      },
+      "portrait": {
+        "file": "Chogath.png",
+        "size": 128,
+        "bytes": 32006,
+        "sha256": "f5381fea0255a8a903381728fec79862dc5c426e25774c5e18def583fb3b1dfb"
+      }
+    },
+    {
+      "id": "32",
+      "token": "Amumu",
+      "names": {
+        "en_US": "Amumu",
+        "tr_TR": "Amumu"
+      },
+      "titles": {
+        "en_US": "the Sad Mummy",
+        "tr_TR": "Hüzünlü Mumya"
+      },
+      "portrait": {
+        "file": "Amumu.png",
+        "size": 128,
+        "bytes": 24683,
+        "sha256": "bb20e52d6f4808d3c3cb5038397fdbff174544ee7c9cf9271deee9240a4b1204"
+      }
+    },
+    {
+      "id": "33",
+      "token": "Rammus",
+      "names": {
+        "en_US": "Rammus",
+        "tr_TR": "Rammus"
+      },
+      "titles": {
+        "en_US": "the Armordillo",
+        "tr_TR": "Zırhlı Armadillo"
+      },
+      "portrait": {
+        "file": "Rammus.png",
+        "size": 128,
+        "bytes": 27369,
+        "sha256": "911faa8b6e8a2b5e018fa1c5f36617488036782e163faa8029d1475885cef6ab"
+      }
+    },
+    {
+      "id": "34",
+      "token": "Anivia",
+      "names": {
+        "en_US": "Anivia",
+        "tr_TR": "Anivia"
+      },
+      "titles": {
+        "en_US": "the Cryophoenix",
+        "tr_TR": "Buz Ankası"
+      },
+      "portrait": {
+        "file": "Anivia.png",
+        "size": 128,
+        "bytes": 27008,
+        "sha256": "f10e316692a616d9f27ff5548a52aa128e794ce736b8daa3e1a2b86217a406d5"
+      }
+    },
+    {
+      "id": "35",
+      "token": "Shaco",
+      "names": {
+        "en_US": "Shaco",
+        "tr_TR": "Shaco"
+      },
+      "titles": {
+        "en_US": "the Demon Jester",
+        "tr_TR": "İblis Soytarı"
+      },
+      "portrait": {
+        "file": "Shaco.png",
+        "size": 128,
+        "bytes": 28951,
+        "sha256": "83ad990c0196b9b33c06b6cdf672db2d1ab3025cde131961ba767ddfff9c7a8a"
+      }
+    },
+    {
+      "id": "36",
+      "token": "DrMundo",
+      "names": {
+        "en_US": "Dr. Mundo",
+        "tr_TR": "Dr. Mundo"
+      },
+      "titles": {
+        "en_US": "the Madman of Zaun",
+        "tr_TR": "Zaun'un Delisi"
+      },
+      "portrait": {
+        "file": "DrMundo.png",
+        "size": 128,
+        "bytes": 30630,
+        "sha256": "496b97ef027d5f90b583329269714623701ad12d013c610ee4c7465916ecb8e0"
+      }
+    },
+    {
+      "id": "37",
+      "token": "Sona",
+      "names": {
+        "en_US": "Sona",
+        "tr_TR": "Sona"
+      },
+      "titles": {
+        "en_US": "Maven of the Strings",
+        "tr_TR": "Müzik Dehası"
+      },
+      "portrait": {
+        "file": "Sona.png",
+        "size": 128,
+        "bytes": 26340,
+        "sha256": "e77557069fdc32b412190e8218d2df235d89265100758f0fd8a3399e7b585548"
+      }
+    },
+    {
+      "id": "38",
+      "token": "Kassadin",
+      "names": {
+        "en_US": "Kassadin",
+        "tr_TR": "Kassadin"
+      },
+      "titles": {
+        "en_US": "the Void Walker",
+        "tr_TR": "Hiçlik Gezgini"
+      },
+      "portrait": {
+        "file": "Kassadin.png",
+        "size": 128,
+        "bytes": 29874,
+        "sha256": "a7616e721346eef6a2af65470f98757e4ad184a53685d412edec583dd5989a15"
+      }
+    },
+    {
+      "id": "39",
+      "token": "Irelia",
+      "names": {
+        "en_US": "Irelia",
+        "tr_TR": "Irelia"
+      },
+      "titles": {
+        "en_US": "the Blade Dancer",
+        "tr_TR": "Bıçakların Dansı"
+      },
+      "portrait": {
+        "file": "Irelia.png",
+        "size": 128,
+        "bytes": 29037,
+        "sha256": "a8cd7e83c7b327516869d67eb9cd96499bcf720d799b814830373cb200a98c9c"
+      }
+    },
+    {
+      "id": "40",
+      "token": "Janna",
+      "names": {
+        "en_US": "Janna",
+        "tr_TR": "Janna"
+      },
+      "titles": {
+        "en_US": "the Storm's Fury",
+        "tr_TR": "Fırtınanın Hiddeti"
+      },
+      "portrait": {
+        "file": "Janna.png",
+        "size": 128,
+        "bytes": 28129,
+        "sha256": "d0a7b79a9d7673b429fc94bb2718a27bff8cdbbbafe9fac294f1cf0cc1982d83"
+      }
+    },
+    {
+      "id": "41",
+      "token": "Gangplank",
+      "names": {
+        "en_US": "Gangplank",
+        "tr_TR": "Gangplank"
+      },
+      "titles": {
+        "en_US": "the Saltwater Scourge",
+        "tr_TR": "Okyanus Şeytanı"
+      },
+      "portrait": {
+        "file": "Gangplank.png",
+        "size": 128,
+        "bytes": 28742,
+        "sha256": "f2bed51abb3d68897a161e152f03e9c9e0bc13039e6b709f551397a52e5aeb39"
+      }
+    },
+    {
+      "id": "42",
+      "token": "Corki",
+      "names": {
+        "en_US": "Corki",
+        "tr_TR": "Corki"
+      },
+      "titles": {
+        "en_US": "the Daring Bombardier",
+        "tr_TR": "Gözüpek Bombacı"
+      },
+      "portrait": {
+        "file": "Corki.png",
+        "size": 128,
+        "bytes": 28457,
+        "sha256": "db997e48b9a4cda57b6e934c131d4718aca559f2b5bdaacc8e81a19d3c2953bb"
+      }
+    },
+    {
+      "id": "43",
+      "token": "Karma",
+      "names": {
+        "en_US": "Karma",
+        "tr_TR": "Karma"
+      },
+      "titles": {
+        "en_US": "the Enlightened One",
+        "tr_TR": "Bilgelik Ateşi"
+      },
+      "portrait": {
+        "file": "Karma.png",
+        "size": 128,
+        "bytes": 30154,
+        "sha256": "e1df55d95c9a90445b59615db2984c3a8a9d8df3578faf968872bbe2e0075bc0"
+      }
+    },
+    {
+      "id": "44",
+      "token": "Taric",
+      "names": {
+        "en_US": "Taric",
+        "tr_TR": "Taric"
+      },
+      "titles": {
+        "en_US": "the Shield of Valoran",
+        "tr_TR": "Valoran'ın Koruyucusu"
+      },
+      "portrait": {
+        "file": "Taric.png",
+        "size": 128,
+        "bytes": 27875,
+        "sha256": "3a91b21a88d562717fb78ada18c95a0b7a077e0c3b941d34829ba5e4d7eceaed"
+      }
+    },
+    {
+      "id": "45",
+      "token": "Veigar",
+      "names": {
+        "en_US": "Veigar",
+        "tr_TR": "Veigar"
+      },
+      "titles": {
+        "en_US": "the Tiny Master of Evil",
+        "tr_TR": "Kötülüğün Minik Efendisi"
+      },
+      "portrait": {
+        "file": "Veigar.png",
+        "size": 128,
+        "bytes": 26807,
+        "sha256": "ace2c32c06d8a96b4de943228b01812f220adf3a4dfaa396e922f7c696221024"
+      }
+    },
+    {
+      "id": "48",
+      "token": "Trundle",
+      "names": {
+        "en_US": "Trundle",
+        "tr_TR": "Trundle"
+      },
+      "titles": {
+        "en_US": "the Troll King",
+        "tr_TR": "Trol Kralı"
+      },
+      "portrait": {
+        "file": "Trundle.png",
+        "size": 128,
+        "bytes": 28260,
+        "sha256": "e77d99af3ac328a80a247fafec728df7be4eda7200300a597b38f093fffe234e"
+      }
+    },
+    {
+      "id": "50",
+      "token": "Swain",
+      "names": {
+        "en_US": "Swain",
+        "tr_TR": "Swain"
+      },
+      "titles": {
+        "en_US": "the Noxian Grand General",
+        "tr_TR": "Yüce Noxus Generali"
+      },
+      "portrait": {
+        "file": "Swain.png",
+        "size": 128,
+        "bytes": 24066,
+        "sha256": "9f4550dd903cf19ee587bd0870f630ce90d6f62fac2a2d07fe46bda153db8f9b"
+      }
+    },
+    {
+      "id": "51",
+      "token": "Caitlyn",
+      "names": {
+        "en_US": "Caitlyn",
+        "tr_TR": "Caitlyn"
+      },
+      "titles": {
+        "en_US": "the Sheriff of Piltover",
+        "tr_TR": "Piltover Şerifi"
+      },
+      "portrait": {
+        "file": "Caitlyn.png",
+        "size": 128,
+        "bytes": 25976,
+        "sha256": "f7a515360f30f33dfe5ab4e8886ce59a70c2d333f924252f48f5f9a2fbc6edf4"
+      }
+    },
+    {
+      "id": "53",
+      "token": "Blitzcrank",
+      "names": {
+        "en_US": "Blitzcrank",
+        "tr_TR": "Blitzcrank"
+      },
+      "titles": {
+        "en_US": "the Great Steam Golem",
+        "tr_TR": "Büyük Buharlı Golem"
+      },
+      "portrait": {
+        "file": "Blitzcrank.png",
+        "size": 128,
+        "bytes": 29858,
+        "sha256": "753db19576c52ab7af43bd5ec2631023654567ecb2e0d83389d016927610d74c"
+      }
+    },
+    {
+      "id": "54",
+      "token": "Malphite",
+      "names": {
+        "en_US": "Malphite",
+        "tr_TR": "Malphite"
+      },
+      "titles": {
+        "en_US": "Shard of the Monolith",
+        "tr_TR": "Yektaş'tan Kopan Parça"
+      },
+      "portrait": {
+        "file": "Malphite.png",
+        "size": 128,
+        "bytes": 26063,
+        "sha256": "233005b989ae25fc6e5e22d1325291bce2d64e49767ebb83413c0f91e1b157c6"
+      }
+    },
+    {
+      "id": "55",
+      "token": "Katarina",
+      "names": {
+        "en_US": "Katarina",
+        "tr_TR": "Katarina"
+      },
+      "titles": {
+        "en_US": "the Sinister Blade",
+        "tr_TR": "Sinsi Bıçak"
+      },
+      "portrait": {
+        "file": "Katarina.png",
+        "size": 128,
+        "bytes": 26732,
+        "sha256": "998f3a479b5441f86f4031aace49bbd70bb83a76c05d39b0697288fe50ba029e"
+      }
+    },
+    {
+      "id": "56",
+      "token": "Nocturne",
+      "names": {
+        "en_US": "Nocturne",
+        "tr_TR": "Nocturne"
+      },
+      "titles": {
+        "en_US": "the Eternal Nightmare",
+        "tr_TR": "Ebedi Kâbus"
+      },
+      "portrait": {
+        "file": "Nocturne.png",
+        "size": 128,
+        "bytes": 27356,
+        "sha256": "b9968b3e2bd60257ed23cede9e69b184ef78096bc196d157c1f6eff9b3d900d5"
+      }
+    },
+    {
+      "id": "57",
+      "token": "Maokai",
+      "names": {
+        "en_US": "Maokai",
+        "tr_TR": "Maokai"
+      },
+      "titles": {
+        "en_US": "the Twisted Treant",
+        "tr_TR": "Çarpık Treant"
+      },
+      "portrait": {
+        "file": "Maokai.png",
+        "size": 128,
+        "bytes": 27854,
+        "sha256": "7e68c320efa332ba9126c6d2d6ccd3a51939d7d1f2b31785fbec8594a0e6f6b3"
+      }
+    },
+    {
+      "id": "58",
+      "token": "Renekton",
+      "names": {
+        "en_US": "Renekton",
+        "tr_TR": "Renekton"
+      },
+      "titles": {
+        "en_US": "the Butcher of the Sands",
+        "tr_TR": "Kumların Kasabı"
+      },
+      "portrait": {
+        "file": "Renekton.png",
+        "size": 128,
+        "bytes": 29409,
+        "sha256": "a3b94121970f7649896ef8c695be265d31c617e33ff9c7c86cff56d1e19724fd"
+      }
+    },
+    {
+      "id": "59",
+      "token": "JarvanIV",
+      "names": {
+        "en_US": "Jarvan IV",
+        "tr_TR": "Jarvan IV"
+      },
+      "titles": {
+        "en_US": "the Exemplar of Demacia",
+        "tr_TR": "Demacia'nın Simgesi"
+      },
+      "portrait": {
+        "file": "JarvanIV.png",
+        "size": 128,
+        "bytes": 28504,
+        "sha256": "9da74ae808585eff7f130f47ce4c6c3ddab0b302b1d39902e273ae0253592764"
+      }
+    },
+    {
+      "id": "60",
+      "token": "Elise",
+      "names": {
+        "en_US": "Elise",
+        "tr_TR": "Elise"
+      },
+      "titles": {
+        "en_US": "the Spider Queen",
+        "tr_TR": "Örümcek Kraliçe"
+      },
+      "portrait": {
+        "file": "Elise.png",
+        "size": 128,
+        "bytes": 27566,
+        "sha256": "cb7e3ec0658c4e8cf86f2829b12203af68cfc9ab95b98579957427134d00c6e0"
+      }
+    },
+    {
+      "id": "61",
+      "token": "Orianna",
+      "names": {
+        "en_US": "Orianna",
+        "tr_TR": "Orianna"
+      },
+      "titles": {
+        "en_US": "the Lady of Clockwork",
+        "tr_TR": "Mekanik Kız"
+      },
+      "portrait": {
+        "file": "Orianna.png",
+        "size": 128,
+        "bytes": 21902,
+        "sha256": "7d70d8bcb2991de3f3512efb565c453a9d470dca78088c05aec3691d22dd7511"
+      }
+    },
+    {
+      "id": "62",
+      "token": "MonkeyKing",
+      "names": {
+        "en_US": "Wukong",
+        "tr_TR": "Wukong"
+      },
+      "titles": {
+        "en_US": "the Monkey King",
+        "tr_TR": "Maymun Kral"
+      },
+      "portrait": {
+        "file": "MonkeyKing.png",
+        "size": 128,
+        "bytes": 29161,
+        "sha256": "2264db1ffde08659aee3380c8ac5643771d872d95a9c9090951d7f2849e61353"
+      }
+    },
+    {
+      "id": "63",
+      "token": "Brand",
+      "names": {
+        "en_US": "Brand",
+        "tr_TR": "Brand"
+      },
+      "titles": {
+        "en_US": "the Burning Vengeance",
+        "tr_TR": "İntikam Ateşi"
+      },
+      "portrait": {
+        "file": "Brand.png",
+        "size": 128,
+        "bytes": 30626,
+        "sha256": "c50bbafb3ed2beea470479b28cd9b2e233a9f88760e61a76cd413d68bafbac52"
+      }
+    },
+    {
+      "id": "64",
+      "token": "LeeSin",
+      "names": {
+        "en_US": "Lee Sin",
+        "tr_TR": "Lee Sin"
+      },
+      "titles": {
+        "en_US": "the Blind Monk",
+        "tr_TR": "Kör Keşiş"
+      },
+      "portrait": {
+        "file": "LeeSin.png",
+        "size": 128,
+        "bytes": 24979,
+        "sha256": "890f439dd16bfa686b3c6f06f9749eb5477e5b706a8ff85cb8161f91adcff9a8"
+      }
+    },
+    {
+      "id": "67",
+      "token": "Vayne",
+      "names": {
+        "en_US": "Vayne",
+        "tr_TR": "Vayne"
+      },
+      "titles": {
+        "en_US": "the Night Hunter",
+        "tr_TR": "Gece Avcısı"
+      },
+      "portrait": {
+        "file": "Vayne.png",
+        "size": 128,
+        "bytes": 28367,
+        "sha256": "d9ea091b8d2eddbf7d08001866d7a0798f2649a7067c61dce15ac92fbc3cb723"
+      }
+    },
+    {
+      "id": "68",
+      "token": "Rumble",
+      "names": {
+        "en_US": "Rumble",
+        "tr_TR": "Rumble"
+      },
+      "titles": {
+        "en_US": "the Mechanized Menace",
+        "tr_TR": "Mekanize Bela"
+      },
+      "portrait": {
+        "file": "Rumble.png",
+        "size": 128,
+        "bytes": 29584,
+        "sha256": "e14a39464abbdb4aba3ac5827e8f717ff7ce5b13d9c6a932da3fc13caa783f36"
+      }
+    },
+    {
+      "id": "69",
+      "token": "Cassiopeia",
+      "names": {
+        "en_US": "Cassiopeia",
+        "tr_TR": "Cassiopeia"
+      },
+      "titles": {
+        "en_US": "the Serpent's Embrace",
+        "tr_TR": "Yılanın Şefkati"
+      },
+      "portrait": {
+        "file": "Cassiopeia.png",
+        "size": 128,
+        "bytes": 26205,
+        "sha256": "da2ad096fc5237e31a1e9d9ebb9b6db6de65e2cab126c9a607c3fa7a36bc8e54"
+      }
+    },
+    {
+      "id": "72",
+      "token": "Skarner",
+      "names": {
+        "en_US": "Skarner",
+        "tr_TR": "Skarner"
+      },
+      "titles": {
+        "en_US": "the Primordial Sovereign",
+        "tr_TR": "Ezeli Hükümdar"
+      },
+      "portrait": {
+        "file": "Skarner.png",
+        "size": 128,
+        "bytes": 29500,
+        "sha256": "cefd97204e9634f6d46216b736279b988f5e0f3ce1ca49ed43a519effd6f05c9"
+      }
+    },
+    {
+      "id": "74",
+      "token": "Heimerdinger",
+      "names": {
+        "en_US": "Heimerdinger",
+        "tr_TR": "Heimerdinger"
+      },
+      "titles": {
+        "en_US": "the Revered Inventor",
+        "tr_TR": "Saygın Mucit"
+      },
+      "portrait": {
+        "file": "Heimerdinger.png",
+        "size": 128,
+        "bytes": 32532,
+        "sha256": "3e54bea65546474fa1154f9ac25c73bd51aff36db5c808377553b1e9f252c56d"
+      }
+    },
+    {
+      "id": "75",
+      "token": "Nasus",
+      "names": {
+        "en_US": "Nasus",
+        "tr_TR": "Nasus"
+      },
+      "titles": {
+        "en_US": "the Curator of the Sands",
+        "tr_TR": "Kumların Efendisi"
+      },
+      "portrait": {
+        "file": "Nasus.png",
+        "size": 128,
+        "bytes": 29763,
+        "sha256": "80b838812e5f14b1e37900d1c14c54835b535d5bd36af6ace19fd23344989be3"
+      }
+    },
+    {
+      "id": "76",
+      "token": "Nidalee",
+      "names": {
+        "en_US": "Nidalee",
+        "tr_TR": "Nidalee"
+      },
+      "titles": {
+        "en_US": "the Bestial Huntress",
+        "tr_TR": "Yabani Avcı"
+      },
+      "portrait": {
+        "file": "Nidalee.png",
+        "size": 128,
+        "bytes": 26077,
+        "sha256": "f6291b72f4ea9ea1fa272f61443bc3580e3f61b870be31c0743824a1c25abf33"
+      }
+    },
+    {
+      "id": "77",
+      "token": "Udyr",
+      "names": {
+        "en_US": "Udyr",
+        "tr_TR": "Udyr"
+      },
+      "titles": {
+        "en_US": "the Spirit Walker",
+        "tr_TR": "Ruh Gezgini"
+      },
+      "portrait": {
+        "file": "Udyr.png",
+        "size": 128,
+        "bytes": 29169,
+        "sha256": "5fa439ae56b9b7a7bdc2ee35661caf8080c19bf2ef5fc0b87ad0315271ac9b93"
+      }
+    },
+    {
+      "id": "78",
+      "token": "Poppy",
+      "names": {
+        "en_US": "Poppy",
+        "tr_TR": "Poppy"
+      },
+      "titles": {
+        "en_US": "Keeper of the Hammer",
+        "tr_TR": "Çekicin Muhafızı"
+      },
+      "portrait": {
+        "file": "Poppy.png",
+        "size": 128,
+        "bytes": 31447,
+        "sha256": "c2cdd3a868b4b9ac5f1f3fef5ca77e930f32b0c98a5c3b83bcb099f75a4b6b7c"
+      }
+    },
+    {
+      "id": "79",
+      "token": "Gragas",
+      "names": {
+        "en_US": "Gragas",
+        "tr_TR": "Gragas"
+      },
+      "titles": {
+        "en_US": "the Rabble Rouser",
+        "tr_TR": "Kavgacı Ayyaş"
+      },
+      "portrait": {
+        "file": "Gragas.png",
+        "size": 128,
+        "bytes": 28755,
+        "sha256": "06599cb8a6b083a3250c3bcd701b1bab1c8f9dab6ea52c7709ac2c895431f4f6"
+      }
+    },
+    {
+      "id": "80",
+      "token": "Pantheon",
+      "names": {
+        "en_US": "Pantheon",
+        "tr_TR": "Pantheon"
+      },
+      "titles": {
+        "en_US": "the Unbreakable Spear",
+        "tr_TR": "Eğilmez Mızrak"
+      },
+      "portrait": {
+        "file": "Pantheon.png",
+        "size": 128,
+        "bytes": 28793,
+        "sha256": "0ab8b436d5d7dd0a4163ec105a4977fc77abfd16757d46a9e958242f2d6858c1"
+      }
+    },
+    {
+      "id": "81",
+      "token": "Ezreal",
+      "names": {
+        "en_US": "Ezreal",
+        "tr_TR": "Ezreal"
+      },
+      "titles": {
+        "en_US": "the Prodigal Explorer",
+        "tr_TR": "Dahi Kâşif"
+      },
+      "portrait": {
+        "file": "Ezreal.png",
+        "size": 128,
+        "bytes": 31064,
+        "sha256": "676467c4362b8745a27db93a44619179820add83be95583d7b2adcfcb4eb7e35"
+      }
+    },
+    {
+      "id": "82",
+      "token": "Mordekaiser",
+      "names": {
+        "en_US": "Mordekaiser",
+        "tr_TR": "Mordekaiser"
+      },
+      "titles": {
+        "en_US": "the Iron Revenant",
+        "tr_TR": "Demir Hortlak"
+      },
+      "portrait": {
+        "file": "Mordekaiser.png",
+        "size": 128,
+        "bytes": 26259,
+        "sha256": "3d3521dedf02d446ae2a506b8b5395a9fba690567dbf6be3cf4523e8c439d9b8"
+      }
+    },
+    {
+      "id": "83",
+      "token": "Yorick",
+      "names": {
+        "en_US": "Yorick",
+        "tr_TR": "Yorick"
+      },
+      "titles": {
+        "en_US": "Shepherd of Souls",
+        "tr_TR": "Ruhların Çobanı"
+      },
+      "portrait": {
+        "file": "Yorick.png",
+        "size": 128,
+        "bytes": 26344,
+        "sha256": "151b64e886222db394d6397734f5297862ddc4216fcc1db4a6ad5d33d5dc241a"
+      }
+    },
+    {
+      "id": "84",
+      "token": "Akali",
+      "names": {
+        "en_US": "Akali",
+        "tr_TR": "Akali"
+      },
+      "titles": {
+        "en_US": "the Rogue Assassin",
+        "tr_TR": "Efendisiz Suikastçı"
+      },
+      "portrait": {
+        "file": "Akali.png",
+        "size": 128,
+        "bytes": 27191,
+        "sha256": "a62acc32c454b5cc39cebd0769f940b34f3d39ddaf157b95acb176027f81e17a"
+      }
+    },
+    {
+      "id": "85",
+      "token": "Kennen",
+      "names": {
+        "en_US": "Kennen",
+        "tr_TR": "Kennen"
+      },
+      "titles": {
+        "en_US": "the Heart of the Tempest",
+        "tr_TR": "Fırtınanın Kalbi"
+      },
+      "portrait": {
+        "file": "Kennen.png",
+        "size": 128,
+        "bytes": 26105,
+        "sha256": "71239ebd9236d5d0fdbccfb8741727e6f13dd007a4d6905e5aa82f6b36aceebd"
+      }
+    },
+    {
+      "id": "86",
+      "token": "Garen",
+      "names": {
+        "en_US": "Garen",
+        "tr_TR": "Garen"
+      },
+      "titles": {
+        "en_US": "The Might of Demacia",
+        "tr_TR": "Demacia'nın Kudreti"
+      },
+      "portrait": {
+        "file": "Garen.png",
+        "size": 128,
+        "bytes": 30705,
+        "sha256": "53018603962e1867b391071f159bb4c60d57919422585c33bfd36551e97f3752"
+      }
+    },
+    {
+      "id": "89",
+      "token": "Leona",
+      "names": {
+        "en_US": "Leona",
+        "tr_TR": "Leona"
+      },
+      "titles": {
+        "en_US": "the Radiant Dawn",
+        "tr_TR": "Seher Işığı"
+      },
+      "portrait": {
+        "file": "Leona.png",
+        "size": 128,
+        "bytes": 31573,
+        "sha256": "d7e170e1d5c37b243663e03d480a4befe727d86d0733e3e411b90297cb192461"
+      }
+    },
+    {
+      "id": "90",
+      "token": "Malzahar",
+      "names": {
+        "en_US": "Malzahar",
+        "tr_TR": "Malzahar"
+      },
+      "titles": {
+        "en_US": "the Prophet of the Void",
+        "tr_TR": "Hiçlik'in Habercisi"
+      },
+      "portrait": {
+        "file": "Malzahar.png",
+        "size": 128,
+        "bytes": 27604,
+        "sha256": "c0f9eb031b22805d1bbed0cd0ee2a7f148541076c1655271665325e2dbf06911"
+      }
+    },
+    {
+      "id": "91",
+      "token": "Talon",
+      "names": {
+        "en_US": "Talon",
+        "tr_TR": "Talon"
+      },
+      "titles": {
+        "en_US": "the Blade's Shadow",
+        "tr_TR": "Bıçağın Gölgesi"
+      },
+      "portrait": {
+        "file": "Talon.png",
+        "size": 128,
+        "bytes": 26989,
+        "sha256": "fc05e5ae6e6d4705a9db3a842fdbce11f429bf333b278f8183caef1d669919d9"
+      }
+    },
+    {
+      "id": "92",
+      "token": "Riven",
+      "names": {
+        "en_US": "Riven",
+        "tr_TR": "Riven"
+      },
+      "titles": {
+        "en_US": "the Exile",
+        "tr_TR": "Sürgün"
+      },
+      "portrait": {
+        "file": "Riven.png",
+        "size": 128,
+        "bytes": 27993,
+        "sha256": "4527ba3804c0b78e0127608708b2a425d1c6eef5f95925c5dcfd707f5fa32139"
+      }
+    },
+    {
+      "id": "96",
+      "token": "KogMaw",
+      "names": {
+        "en_US": "Kog'Maw",
+        "tr_TR": "Kog'Maw"
+      },
+      "titles": {
+        "en_US": "the Mouth of the Abyss",
+        "tr_TR": "Cehennemin Dişleri"
+      },
+      "portrait": {
+        "file": "KogMaw.png",
+        "size": 128,
+        "bytes": 29237,
+        "sha256": "a5836dd40801e9f6275c1b74de8ba6de2de09ab2d24ec2e9695f958917348f1a"
+      }
+    },
+    {
+      "id": "98",
+      "token": "Shen",
+      "names": {
+        "en_US": "Shen",
+        "tr_TR": "Shen"
+      },
+      "titles": {
+        "en_US": "the Eye of Twilight",
+        "tr_TR": "Alacakaranlığın Gözü"
+      },
+      "portrait": {
+        "file": "Shen.png",
+        "size": 128,
+        "bytes": 25298,
+        "sha256": "6570a91fb958ef079805dadd8c7a628da569d9601883b6b24610f0858bda8239"
+      }
+    },
+    {
+      "id": "99",
+      "token": "Lux",
+      "names": {
+        "en_US": "Lux",
+        "tr_TR": "Lux"
+      },
+      "titles": {
+        "en_US": "the Lady of Luminosity",
+        "tr_TR": "Işık Leydisi"
+      },
+      "portrait": {
+        "file": "Lux.png",
+        "size": 128,
+        "bytes": 29188,
+        "sha256": "64639bea2aa7d622dd07287de7a7820950e567f0993c7dcc422e1e699fd743fd"
+      }
+    },
+    {
+      "id": "101",
+      "token": "Xerath",
+      "names": {
+        "en_US": "Xerath",
+        "tr_TR": "Xerath"
+      },
+      "titles": {
+        "en_US": "the Magus Ascendant",
+        "tr_TR": "Yüksek Büyücü"
+      },
+      "portrait": {
+        "file": "Xerath.png",
+        "size": 128,
+        "bytes": 24656,
+        "sha256": "b204c7007dfe3dd7203c36a65ac6798f39fd96ba10ab981fa82e488aa170ed38"
+      }
+    },
+    {
+      "id": "102",
+      "token": "Shyvana",
+      "names": {
+        "en_US": "Shyvana",
+        "tr_TR": "Shyvana"
+      },
+      "titles": {
+        "en_US": "the Half-Dragon",
+        "tr_TR": "Ejder Kanı"
+      },
+      "portrait": {
+        "file": "Shyvana.png",
+        "size": 128,
+        "bytes": 39720,
+        "sha256": "f65317e9ded51d97ea2e53293984b7a5c640242a7099df7fb3de0aad356594b0"
+      }
+    },
+    {
+      "id": "103",
+      "token": "Ahri",
+      "names": {
+        "en_US": "Ahri",
+        "tr_TR": "Ahri"
+      },
+      "titles": {
+        "en_US": "the Nine-Tailed Fox",
+        "tr_TR": "Dokuz Kuyruklu Tilki"
+      },
+      "portrait": {
+        "file": "Ahri.png",
+        "size": 128,
+        "bytes": 28511,
+        "sha256": "8e93368d97e3d302463c4e83ac5980d1f0a3a0aaf92ac44435730fecbd55b565"
+      }
+    },
+    {
+      "id": "104",
+      "token": "Graves",
+      "names": {
+        "en_US": "Graves",
+        "tr_TR": "Graves"
+      },
+      "titles": {
+        "en_US": "the Outlaw",
+        "tr_TR": "Kanun Kaçağı"
+      },
+      "portrait": {
+        "file": "Graves.png",
+        "size": 128,
+        "bytes": 28267,
+        "sha256": "6f171c830d729e9b8b23c6a4d772f2bd44f90304101f1e6a299920b4ecda67d9"
+      }
+    },
+    {
+      "id": "105",
+      "token": "Fizz",
+      "names": {
+        "en_US": "Fizz",
+        "tr_TR": "Fizz"
+      },
+      "titles": {
+        "en_US": "the Tidal Trickster",
+        "tr_TR": "Dalgaların Dümencisi"
+      },
+      "portrait": {
+        "file": "Fizz.png",
+        "size": 128,
+        "bytes": 27947,
+        "sha256": "447fa01c18cc5bdcd0e014825f7825a93f05d32bde8226bb69fdf58fd6412999"
+      }
+    },
+    {
+      "id": "106",
+      "token": "Volibear",
+      "names": {
+        "en_US": "Volibear",
+        "tr_TR": "Volibear"
+      },
+      "titles": {
+        "en_US": "the Relentless Storm",
+        "tr_TR": "Ebedi Fırtına"
+      },
+      "portrait": {
+        "file": "Volibear.png",
+        "size": 128,
+        "bytes": 29127,
+        "sha256": "36ab730707d6835a6a6fefe216ae3d8bf9d416970fc3223c857f109f404ee5ab"
+      }
+    },
+    {
+      "id": "107",
+      "token": "Rengar",
+      "names": {
+        "en_US": "Rengar",
+        "tr_TR": "Rengar"
+      },
+      "titles": {
+        "en_US": "the Pridestalker",
+        "tr_TR": "Gölge Avcı"
+      },
+      "portrait": {
+        "file": "Rengar.png",
+        "size": 128,
+        "bytes": 31091,
+        "sha256": "afc37ac7e29cbc58e31e3d127e26a9c1e09f05fcc489adbb512ad6710b63ff5e"
+      }
+    },
+    {
+      "id": "110",
+      "token": "Varus",
+      "names": {
+        "en_US": "Varus",
+        "tr_TR": "Varus"
+      },
+      "titles": {
+        "en_US": "the Arrow of Retribution",
+        "tr_TR": "İntikam Oku"
+      },
+      "portrait": {
+        "file": "Varus.png",
+        "size": 128,
+        "bytes": 28137,
+        "sha256": "1a300d007f9a3bc76342534a16cdf025ac111e733f69667bb4f065869a5ae9f4"
+      }
+    },
+    {
+      "id": "111",
+      "token": "Nautilus",
+      "names": {
+        "en_US": "Nautilus",
+        "tr_TR": "Nautilus"
+      },
+      "titles": {
+        "en_US": "the Titan of the Depths",
+        "tr_TR": "Derinliklerin Devi"
+      },
+      "portrait": {
+        "file": "Nautilus.png",
+        "size": 128,
+        "bytes": 28532,
+        "sha256": "6e8dfa2e6ba3d4564745fe69ace7c796898aa023a2af2727b0be127316712c2c"
+      }
+    },
+    {
+      "id": "112",
+      "token": "Viktor",
+      "names": {
+        "en_US": "Viktor",
+        "tr_TR": "Viktor"
+      },
+      "titles": {
+        "en_US": "the Herald of the Arcane",
+        "tr_TR": "Sihrin Elçisi"
+      },
+      "portrait": {
+        "file": "Viktor.png",
+        "size": 128,
+        "bytes": 30530,
+        "sha256": "caf7df593c7713892aac575d1031e9693066c57b86c25ff19542f4ca98c2159a"
+      }
+    },
+    {
+      "id": "113",
+      "token": "Sejuani",
+      "names": {
+        "en_US": "Sejuani",
+        "tr_TR": "Sejuani"
+      },
+      "titles": {
+        "en_US": "Fury of the North",
+        "tr_TR": "Kuzeyin Hiddeti"
+      },
+      "portrait": {
+        "file": "Sejuani.png",
+        "size": 128,
+        "bytes": 31761,
+        "sha256": "a84f6106746dd2cc0c173e6a995d7310a2ee676c7a22630f041fa1869bc6ef86"
+      }
+    },
+    {
+      "id": "114",
+      "token": "Fiora",
+      "names": {
+        "en_US": "Fiora",
+        "tr_TR": "Fiora"
+      },
+      "titles": {
+        "en_US": "the Grand Duelist",
+        "tr_TR": "Büyük Düellocu"
+      },
+      "portrait": {
+        "file": "Fiora.png",
+        "size": 128,
+        "bytes": 28094,
+        "sha256": "b76387ea62f007ece3e06e589ac15bc9bf5452472b70a0d847d096b06f6785b7"
+      }
+    },
+    {
+      "id": "115",
+      "token": "Ziggs",
+      "names": {
+        "en_US": "Ziggs",
+        "tr_TR": "Ziggs"
+      },
+      "titles": {
+        "en_US": "the Hexplosives Expert",
+        "tr_TR": "Sihirmayın Uzmanı"
+      },
+      "portrait": {
+        "file": "Ziggs.png",
+        "size": 128,
+        "bytes": 28542,
+        "sha256": "cc3ea57671db30642002b5c36c0a6c851aacb7b2d6a5af10069f9f00b00775a9"
+      }
+    },
+    {
+      "id": "117",
+      "token": "Lulu",
+      "names": {
+        "en_US": "Lulu",
+        "tr_TR": "Lulu"
+      },
+      "titles": {
+        "en_US": "the Fae Sorceress",
+        "tr_TR": "Peri Sihirbaz"
+      },
+      "portrait": {
+        "file": "Lulu.png",
+        "size": 128,
+        "bytes": 29539,
+        "sha256": "ca22c4a042d66085ef7794c8b351b57880739be454aa4128fbdd7506c02d1a50"
+      }
+    },
+    {
+      "id": "119",
+      "token": "Draven",
+      "names": {
+        "en_US": "Draven",
+        "tr_TR": "Draven"
+      },
+      "titles": {
+        "en_US": "the Glorious Executioner",
+        "tr_TR": "Görkemli Cellat"
+      },
+      "portrait": {
+        "file": "Draven.png",
+        "size": 128,
+        "bytes": 26400,
+        "sha256": "9b62ecd81173ff55d83a7a9e42d7f9553288856e8365cc3bcbbf4ce3bf4091a6"
+      }
+    },
+    {
+      "id": "120",
+      "token": "Hecarim",
+      "names": {
+        "en_US": "Hecarim",
+        "tr_TR": "Hecarim"
+      },
+      "titles": {
+        "en_US": "the Shadow of War",
+        "tr_TR": "Savaşın Gölgesi"
+      },
+      "portrait": {
+        "file": "Hecarim.png",
+        "size": 128,
+        "bytes": 28985,
+        "sha256": "ba5b2d3fd406fdd81e52e359231024ef4877009bdcf61c9d7ca389916fe61509"
+      }
+    },
+    {
+      "id": "121",
+      "token": "Khazix",
+      "names": {
+        "en_US": "Kha'Zix",
+        "tr_TR": "Kha'Zix"
+      },
+      "titles": {
+        "en_US": "the Voidreaver",
+        "tr_TR": "Hiçlik Yağmacısı"
+      },
+      "portrait": {
+        "file": "Khazix.png",
+        "size": 128,
+        "bytes": 23545,
+        "sha256": "30007408b2c91e58a8036116f222f70b1d148699b994a109a30eacb4eff6bb63"
+      }
+    },
+    {
+      "id": "122",
+      "token": "Darius",
+      "names": {
+        "en_US": "Darius",
+        "tr_TR": "Darius"
+      },
+      "titles": {
+        "en_US": "the Hand of Noxus",
+        "tr_TR": "Noxus'un Eli"
+      },
+      "portrait": {
+        "file": "Darius.png",
+        "size": 128,
+        "bytes": 27666,
+        "sha256": "4c73167413335e00b3ece58fadaa495a0c3fe05184b246b0f8b9af923a0d3d81"
+      }
+    },
+    {
+      "id": "126",
+      "token": "Jayce",
+      "names": {
+        "en_US": "Jayce",
+        "tr_TR": "Jayce"
+      },
+      "titles": {
+        "en_US": "the Defender of Tomorrow",
+        "tr_TR": "Yarınların Koruyucusu"
+      },
+      "portrait": {
+        "file": "Jayce.png",
+        "size": 128,
+        "bytes": 23552,
+        "sha256": "81301e79adf1c92dd700defb5e1ee11cb8b7ef04b7034554aacb067c66256a38"
+      }
+    },
+    {
+      "id": "127",
+      "token": "Lissandra",
+      "names": {
+        "en_US": "Lissandra",
+        "tr_TR": "Lissandra"
+      },
+      "titles": {
+        "en_US": "the Ice Witch",
+        "tr_TR": "Buz Cadısı"
+      },
+      "portrait": {
+        "file": "Lissandra.png",
+        "size": 128,
+        "bytes": 28806,
+        "sha256": "ece7fc0269138d30380dbb0420ccf822e7ca95819d7d911a0e29f7d10cf7445d"
+      }
+    },
+    {
+      "id": "131",
+      "token": "Diana",
+      "names": {
+        "en_US": "Diana",
+        "tr_TR": "Diana"
+      },
+      "titles": {
+        "en_US": "Scorn of the Moon",
+        "tr_TR": "Ay'ın Hiddeti"
+      },
+      "portrait": {
+        "file": "Diana.png",
+        "size": 128,
+        "bytes": 24762,
+        "sha256": "d967ef71d043a49c60dce6f19725fd17d8e8362ea3c059f9ba38906688905d93"
+      }
+    },
+    {
+      "id": "133",
+      "token": "Quinn",
+      "names": {
+        "en_US": "Quinn",
+        "tr_TR": "Quinn"
+      },
+      "titles": {
+        "en_US": "Demacia's Wings",
+        "tr_TR": "Demacia'nın Kanatları "
+      },
+      "portrait": {
+        "file": "Quinn.png",
+        "size": 128,
+        "bytes": 30154,
+        "sha256": "69ac72c21c771fe80492a7a6316dbe7053c0f20f0bb35ecb59d43f6d916d90e4"
+      }
+    },
+    {
+      "id": "134",
+      "token": "Syndra",
+      "names": {
+        "en_US": "Syndra",
+        "tr_TR": "Syndra"
+      },
+      "titles": {
+        "en_US": "the Dark Sovereign",
+        "tr_TR": "Gücün Karanlık Yüzü"
+      },
+      "portrait": {
+        "file": "Syndra.png",
+        "size": 128,
+        "bytes": 30524,
+        "sha256": "51424965682912746a4ac1a66c9c7d4e3d08333aaf8a59b9865725166580f7b3"
+      }
+    },
+    {
+      "id": "136",
+      "token": "AurelionSol",
+      "names": {
+        "en_US": "Aurelion Sol",
+        "tr_TR": "Aurelion Sol"
+      },
+      "titles": {
+        "en_US": "The Star Forger",
+        "tr_TR": "Yıldızların Hâkimi"
+      },
+      "portrait": {
+        "file": "AurelionSol.png",
+        "size": 128,
+        "bytes": 26953,
+        "sha256": "a8888510b555c75b35f291a1474e28f46875a543eafcbf4d3595a71654856d7c"
+      }
+    },
+    {
+      "id": "141",
+      "token": "Kayn",
+      "names": {
+        "en_US": "Kayn",
+        "tr_TR": "Kayn"
+      },
+      "titles": {
+        "en_US": "the Shadow Reaper",
+        "tr_TR": "Gölge Cellat"
+      },
+      "portrait": {
+        "file": "Kayn.png",
+        "size": 128,
+        "bytes": 25653,
+        "sha256": "7a7e6e8f8df01879296ed9de5710329a2f3c541418ae277c65175e1ba2212982"
+      }
+    },
+    {
+      "id": "142",
+      "token": "Zoe",
+      "names": {
+        "en_US": "Zoe",
+        "tr_TR": "Zoe"
+      },
+      "titles": {
+        "en_US": "the Aspect of Twilight",
+        "tr_TR": "Alacakaranlığın Sureti"
+      },
+      "portrait": {
+        "file": "Zoe.png",
+        "size": 128,
+        "bytes": 27849,
+        "sha256": "2413cb98c5f863b8570a012e1927e4908ee78be0f7619ab3ce471e8c7da56bb2"
+      }
+    },
+    {
+      "id": "143",
+      "token": "Zyra",
+      "names": {
+        "en_US": "Zyra",
+        "tr_TR": "Zyra"
+      },
+      "titles": {
+        "en_US": "Rise of the Thorns",
+        "tr_TR": "Dikenli Cazibe"
+      },
+      "portrait": {
+        "file": "Zyra.png",
+        "size": 128,
+        "bytes": 26347,
+        "sha256": "9993a6caf52f955ad41077e56b56f2472c07c1a589fb4d1c66097ddf775feda4"
+      }
+    },
+    {
+      "id": "145",
+      "token": "Kaisa",
+      "names": {
+        "en_US": "Kai'Sa",
+        "tr_TR": "Kai'Sa"
+      },
+      "titles": {
+        "en_US": "Daughter of the Void",
+        "tr_TR": "Hiçlik'in Kızı"
+      },
+      "portrait": {
+        "file": "Kaisa.png",
+        "size": 128,
+        "bytes": 26828,
+        "sha256": "e0e86ccb7143d20bcbd83f192530f9712bf4b1d6306ec07a06992d4b72676443"
+      }
+    },
+    {
+      "id": "147",
+      "token": "Seraphine",
+      "names": {
+        "en_US": "Seraphine",
+        "tr_TR": "Seraphine"
+      },
+      "titles": {
+        "en_US": "the Starry-Eyed Songstress",
+        "tr_TR": "Yükselen Yıldız"
+      },
+      "portrait": {
+        "file": "Seraphine.png",
+        "size": 128,
+        "bytes": 27763,
+        "sha256": "87bfe49f6595aa4b3b002f9768487d5d410badf25dfbb0f7bb54de11b0d50254"
+      }
+    },
+    {
+      "id": "150",
+      "token": "Gnar",
+      "names": {
+        "en_US": "Gnar",
+        "tr_TR": "Gnar"
+      },
+      "titles": {
+        "en_US": "the Missing Link",
+        "tr_TR": "Kayıp Halka"
+      },
+      "portrait": {
+        "file": "Gnar.png",
+        "size": 128,
+        "bytes": 25845,
+        "sha256": "d566858ab7ae4a6887f3490cedcd9a7097f5b5214d78c0b7f1b631567f8d739e"
+      }
+    },
+    {
+      "id": "154",
+      "token": "Zac",
+      "names": {
+        "en_US": "Zac",
+        "tr_TR": "Zac"
+      },
+      "titles": {
+        "en_US": "the Secret Weapon",
+        "tr_TR": "Gizli Silah"
+      },
+      "portrait": {
+        "file": "Zac.png",
+        "size": 128,
+        "bytes": 25794,
+        "sha256": "be2426155e937aa048cd22cab2342dd7ecbc591a90c5417d0bd3759ab5876aa6"
+      }
+    },
+    {
+      "id": "157",
+      "token": "Yasuo",
+      "names": {
+        "en_US": "Yasuo",
+        "tr_TR": "Yasuo"
+      },
+      "titles": {
+        "en_US": "the Unforgiven",
+        "tr_TR": "Günahkâr Kılıç"
+      },
+      "portrait": {
+        "file": "Yasuo.png",
+        "size": 128,
+        "bytes": 28213,
+        "sha256": "25a7597bfbd3198740b56d369734542f9e7b2100645d9f1199d969c7e1538ffb"
+      }
+    },
+    {
+      "id": "161",
+      "token": "Velkoz",
+      "names": {
+        "en_US": "Vel'Koz",
+        "tr_TR": "Vel'Koz"
+      },
+      "titles": {
+        "en_US": "the Eye of the Void",
+        "tr_TR": "Hiçlik'in Gözü"
+      },
+      "portrait": {
+        "file": "Velkoz.png",
+        "size": 128,
+        "bytes": 29187,
+        "sha256": "263e174bec40da4a00656390621f4bb7e81677c39527ed98ad63ed12c52308ee"
+      }
+    },
+    {
+      "id": "163",
+      "token": "Taliyah",
+      "names": {
+        "en_US": "Taliyah",
+        "tr_TR": "Taliyah"
+      },
+      "titles": {
+        "en_US": "the Stoneweaver",
+        "tr_TR": "Taşların Dokuyucusu"
+      },
+      "portrait": {
+        "file": "Taliyah.png",
+        "size": 128,
+        "bytes": 24435,
+        "sha256": "436958c1d99411e473c7065bd969cec65ebdf61702d5b266db7e0720a3937c85"
+      }
+    },
+    {
+      "id": "164",
+      "token": "Camille",
+      "names": {
+        "en_US": "Camille",
+        "tr_TR": "Camille"
+      },
+      "titles": {
+        "en_US": "the Steel Shadow",
+        "tr_TR": "Çelik Gölge"
+      },
+      "portrait": {
+        "file": "Camille.png",
+        "size": 128,
+        "bytes": 26879,
+        "sha256": "54bfa2dc66fc3885279d4546a4d9651f3a16bd4e4474ceaf2e319bf7f673138a"
+      }
+    },
+    {
+      "id": "166",
+      "token": "Akshan",
+      "names": {
+        "en_US": "Akshan",
+        "tr_TR": "Akshan"
+      },
+      "titles": {
+        "en_US": "the Rogue Sentinel",
+        "tr_TR": "Efendisiz Muhafız"
+      },
+      "portrait": {
+        "file": "Akshan.png",
+        "size": 128,
+        "bytes": 25518,
+        "sha256": "da9a6cec8d8085b85e35b7ef0f4fb0ef368992b86760ea72a6539095482e5043"
+      }
+    },
+    {
+      "id": "200",
+      "token": "Belveth",
+      "names": {
+        "en_US": "Bel'Veth",
+        "tr_TR": "Bel'Veth"
+      },
+      "titles": {
+        "en_US": "the Empress of the Void",
+        "tr_TR": "Hiçlik'in İmparatoriçesi"
+      },
+      "portrait": {
+        "file": "Belveth.png",
+        "size": 128,
+        "bytes": 25348,
+        "sha256": "9959345f8316af4ff29d9bf68ab6c8450c85a3742ba4f3e6952ab19d4d0057f1"
+      }
+    },
+    {
+      "id": "201",
+      "token": "Braum",
+      "names": {
+        "en_US": "Braum",
+        "tr_TR": "Braum"
+      },
+      "titles": {
+        "en_US": "the Heart of the Freljord",
+        "tr_TR": "Freljord'un Yüreği"
+      },
+      "portrait": {
+        "file": "Braum.png",
+        "size": 128,
+        "bytes": 23674,
+        "sha256": "1ada9222fe928d32cca4b91fc374fb41cacb6157f0122a390ca611c3e2c29daa"
+      }
+    },
+    {
+      "id": "202",
+      "token": "Jhin",
+      "names": {
+        "en_US": "Jhin",
+        "tr_TR": "Jhin"
+      },
+      "titles": {
+        "en_US": "the Virtuoso",
+        "tr_TR": "Virtüöz"
+      },
+      "portrait": {
+        "file": "Jhin.png",
+        "size": 128,
+        "bytes": 25526,
+        "sha256": "dd24ce955ba61995956f1a48cb9b90b9b52936bb23bf05e0cb74cfc9c74a4b0c"
+      }
+    },
+    {
+      "id": "203",
+      "token": "Kindred",
+      "names": {
+        "en_US": "Kindred",
+        "tr_TR": "Kindred"
+      },
+      "titles": {
+        "en_US": "The Eternal Hunters",
+        "tr_TR": "Madalyonun İki Yüzü"
+      },
+      "portrait": {
+        "file": "Kindred.png",
+        "size": 128,
+        "bytes": 29250,
+        "sha256": "a789f7340a9e390c8627be587cb4f236736f55907c8e36b792ca1f6221ade4ed"
+      }
+    },
+    {
+      "id": "221",
+      "token": "Zeri",
+      "names": {
+        "en_US": "Zeri",
+        "tr_TR": "Zeri"
+      },
+      "titles": {
+        "en_US": "The Spark of Zaun",
+        "tr_TR": "Zaun'un Kıvılcımı"
+      },
+      "portrait": {
+        "file": "Zeri.png",
+        "size": 128,
+        "bytes": 28570,
+        "sha256": "5fc4e7ed3b8184495375ea0b8e35a625521cddc7d17d1d6e30e13b683b36100c"
+      }
+    },
+    {
+      "id": "222",
+      "token": "Jinx",
+      "names": {
+        "en_US": "Jinx",
+        "tr_TR": "Jinx"
+      },
+      "titles": {
+        "en_US": "the Loose Cannon",
+        "tr_TR": "Delifişek"
+      },
+      "portrait": {
+        "file": "Jinx.png",
+        "size": 128,
+        "bytes": 27938,
+        "sha256": "2777d44345974b93f8af378430811670566d0451b6410b2caff2984e93797357"
+      }
+    },
+    {
+      "id": "223",
+      "token": "TahmKench",
+      "names": {
+        "en_US": "Tahm Kench",
+        "tr_TR": "Tahm Kench"
+      },
+      "titles": {
+        "en_US": "The River King",
+        "tr_TR": "Nehrin Kralı"
+      },
+      "portrait": {
+        "file": "TahmKench.png",
+        "size": 128,
+        "bytes": 27628,
+        "sha256": "138eaa3abe89c804e7ef287f8d3bf69172be797965df958b259663c3d4389e42"
+      }
+    },
+    {
+      "id": "233",
+      "token": "Briar",
+      "names": {
+        "en_US": "Briar",
+        "tr_TR": "Briar"
+      },
+      "titles": {
+        "en_US": "the Restrained Hunger",
+        "tr_TR": "Bastırılmış Açlık"
+      },
+      "portrait": {
+        "file": "Briar.png",
+        "size": 128,
+        "bytes": 31369,
+        "sha256": "dbecebf6559e79383b208ea340c1cffeea0867b757dff0b8525dd0e0a751ff1c"
+      }
+    },
+    {
+      "id": "234",
+      "token": "Viego",
+      "names": {
+        "en_US": "Viego",
+        "tr_TR": "Viego"
+      },
+      "titles": {
+        "en_US": "The Ruined King",
+        "tr_TR": "Mahvolmuş Kral"
+      },
+      "portrait": {
+        "file": "Viego.png",
+        "size": 128,
+        "bytes": 28601,
+        "sha256": "582fda91453e711bf45146e75ae7b0db0a2aa148499cffd4919050a1b96e9316"
+      }
+    },
+    {
+      "id": "235",
+      "token": "Senna",
+      "names": {
+        "en_US": "Senna",
+        "tr_TR": "Senna"
+      },
+      "titles": {
+        "en_US": "the Redeemer",
+        "tr_TR": "Arındırıcı"
+      },
+      "portrait": {
+        "file": "Senna.png",
+        "size": 128,
+        "bytes": 23661,
+        "sha256": "9ea2bd78c36f3c9b466a0f6df52154007663bb77cab7c07d87496885f0f86683"
+      }
+    },
+    {
+      "id": "236",
+      "token": "Lucian",
+      "names": {
+        "en_US": "Lucian",
+        "tr_TR": "Lucian"
+      },
+      "titles": {
+        "en_US": "the Purifier",
+        "tr_TR": "İnfazcı"
+      },
+      "portrait": {
+        "file": "Lucian.png",
+        "size": 128,
+        "bytes": 27998,
+        "sha256": "75e3de3e43f732f815293472167e0022118a0be55a627f10794bc8043e2602cb"
+      }
+    },
+    {
+      "id": "238",
+      "token": "Zed",
+      "names": {
+        "en_US": "Zed",
+        "tr_TR": "Zed"
+      },
+      "titles": {
+        "en_US": "the Master of Shadows",
+        "tr_TR": "Gölgelerin Efendisi"
+      },
+      "portrait": {
+        "file": "Zed.png",
+        "size": 128,
+        "bytes": 28879,
+        "sha256": "3ad3e956e9ad5ca3127d8f685faf69d4251fb726e9b4f0be989764f0027e9c5f"
+      }
+    },
+    {
+      "id": "240",
+      "token": "Kled",
+      "names": {
+        "en_US": "Kled",
+        "tr_TR": "Kled"
+      },
+      "titles": {
+        "en_US": "the Cantankerous Cavalier",
+        "tr_TR": "Deli Bozuk Süvari"
+      },
+      "portrait": {
+        "file": "Kled.png",
+        "size": 128,
+        "bytes": 28478,
+        "sha256": "4d71421e5e0a4fd8092fc9b6d91cc10fb36a067fc8a74b5e2fce2e718d3f2566"
+      }
+    },
+    {
+      "id": "245",
+      "token": "Ekko",
+      "names": {
+        "en_US": "Ekko",
+        "tr_TR": "Ekko"
+      },
+      "titles": {
+        "en_US": "the Boy Who Shattered Time",
+        "tr_TR": "Zamanı Kıran Çocuk"
+      },
+      "portrait": {
+        "file": "Ekko.png",
+        "size": 128,
+        "bytes": 26511,
+        "sha256": "6b2219dd6a3888d5572a2b2f2f522c3eeac490578f82f58171adfdf8e647b093"
+      }
+    },
+    {
+      "id": "246",
+      "token": "Qiyana",
+      "names": {
+        "en_US": "Qiyana",
+        "tr_TR": "Qiyana"
+      },
+      "titles": {
+        "en_US": "Empress of the Elements",
+        "tr_TR": "Elementlerin İmparatoriçesi"
+      },
+      "portrait": {
+        "file": "Qiyana.png",
+        "size": 128,
+        "bytes": 30662,
+        "sha256": "b7bc7f2b7b4acd45b994005e87710c779c1c9bb89343e02f1fd1e98533a1f93f"
+      }
+    },
+    {
+      "id": "254",
+      "token": "Vi",
+      "names": {
+        "en_US": "Vi",
+        "tr_TR": "Vi"
+      },
+      "titles": {
+        "en_US": "the Piltover Enforcer",
+        "tr_TR": "Piltover Fedaisi"
+      },
+      "portrait": {
+        "file": "Vi.png",
+        "size": 128,
+        "bytes": 33358,
+        "sha256": "282bd7a3e6a3bdd309f90eebf03b1fb7009a5357e6f53e158dd8c7df8103b4ab"
+      }
+    },
+    {
+      "id": "266",
+      "token": "Aatrox",
+      "names": {
+        "en_US": "Aatrox",
+        "tr_TR": "Aatrox"
+      },
+      "titles": {
+        "en_US": "the Darkin Blade",
+        "tr_TR": "Darkin Kılıcı"
+      },
+      "portrait": {
+        "file": "Aatrox.png",
+        "size": 128,
+        "bytes": 25644,
+        "sha256": "852d739fb696684549064266851df91ecd03729e06b1a192dc14af01549b7f3f"
+      }
+    },
+    {
+      "id": "267",
+      "token": "Nami",
+      "names": {
+        "en_US": "Nami",
+        "tr_TR": "Nami"
+      },
+      "titles": {
+        "en_US": "the Tidecaller",
+        "tr_TR": "Dalga Çağıran"
+      },
+      "portrait": {
+        "file": "Nami.png",
+        "size": 128,
+        "bytes": 28176,
+        "sha256": "f43e652c61cd4998274e966a1e91e00fb3d51cc6202f7e53a5f2c7da160ddd23"
+      }
+    },
+    {
+      "id": "268",
+      "token": "Azir",
+      "names": {
+        "en_US": "Azir",
+        "tr_TR": "Azir"
+      },
+      "titles": {
+        "en_US": "the Emperor of the Sands",
+        "tr_TR": "Kumların İmparatoru"
+      },
+      "portrait": {
+        "file": "Azir.png",
+        "size": 128,
+        "bytes": 25934,
+        "sha256": "fa90e249ef38adeabd757f24fc4069db8caccdf64353868d9683a5a9c4c81a35"
+      }
+    },
+    {
+      "id": "350",
+      "token": "Yuumi",
+      "names": {
+        "en_US": "Yuumi",
+        "tr_TR": "Yuumi"
+      },
+      "titles": {
+        "en_US": "the Magical Cat",
+        "tr_TR": "Sihirli Kedi"
+      },
+      "portrait": {
+        "file": "Yuumi.png",
+        "size": 128,
+        "bytes": 28605,
+        "sha256": "63283c06c2b3a4873a83cb9d00b2ee5892f7bcd7cd009fd8b6ff893f92138b9e"
+      }
+    },
+    {
+      "id": "360",
+      "token": "Samira",
+      "names": {
+        "en_US": "Samira",
+        "tr_TR": "Samira"
+      },
+      "titles": {
+        "en_US": "the Desert Rose",
+        "tr_TR": "Çöl Gülü"
+      },
+      "portrait": {
+        "file": "Samira.png",
+        "size": 128,
+        "bytes": 24690,
+        "sha256": "0a30028f649d72534fddf5c66e713792511dc79cb4ce882b7b7828eeabe35aa7"
+      }
+    },
+    {
+      "id": "412",
+      "token": "Thresh",
+      "names": {
+        "en_US": "Thresh",
+        "tr_TR": "Thresh"
+      },
+      "titles": {
+        "en_US": "the Chain Warden",
+        "tr_TR": "Zincirli Gardiyan"
+      },
+      "portrait": {
+        "file": "Thresh.png",
+        "size": 128,
+        "bytes": 26720,
+        "sha256": "27f9bfc32eb28d9e17e42e29f8d555c91110e040991d56577f433ddc9eca6c7e"
+      }
+    },
+    {
+      "id": "420",
+      "token": "Illaoi",
+      "names": {
+        "en_US": "Illaoi",
+        "tr_TR": "Illaoi"
+      },
+      "titles": {
+        "en_US": "the Kraken Priestess",
+        "tr_TR": "Ruhani Rehber"
+      },
+      "portrait": {
+        "file": "Illaoi.png",
+        "size": 128,
+        "bytes": 25338,
+        "sha256": "1334b302ec0fb4895e15033351122427786cfc25c6c30b4f9b43e2a8212314c1"
+      }
+    },
+    {
+      "id": "421",
+      "token": "RekSai",
+      "names": {
+        "en_US": "Rek'Sai",
+        "tr_TR": "Rek'Sai"
+      },
+      "titles": {
+        "en_US": "the Void Burrower",
+        "tr_TR": "Yeraltındaki Dehşet"
+      },
+      "portrait": {
+        "file": "RekSai.png",
+        "size": 128,
+        "bytes": 27922,
+        "sha256": "881fcd45ab0566be11312e358b9fe33f61656bbafe5b0ae4c95e5b3ca9cacfc3"
+      }
+    },
+    {
+      "id": "427",
+      "token": "Ivern",
+      "names": {
+        "en_US": "Ivern",
+        "tr_TR": "Ivern"
+      },
+      "titles": {
+        "en_US": "the Green Father",
+        "tr_TR": "Doğasever Baba"
+      },
+      "portrait": {
+        "file": "Ivern.png",
+        "size": 128,
+        "bytes": 25942,
+        "sha256": "a79756ca23f8f93a882f47e4ce5d4228b70bf002a1ea320d5a69fa16491c5df4"
+      }
+    },
+    {
+      "id": "429",
+      "token": "Kalista",
+      "names": {
+        "en_US": "Kalista",
+        "tr_TR": "Kalista"
+      },
+      "titles": {
+        "en_US": "the Spear of Vengeance",
+        "tr_TR": "İntikam Mızrağı"
+      },
+      "portrait": {
+        "file": "Kalista.png",
+        "size": 128,
+        "bytes": 28603,
+        "sha256": "3809361a78dfb97d3660fd47345145287d48af10909426d353b451cf52dc093b"
+      }
+    },
+    {
+      "id": "432",
+      "token": "Bard",
+      "names": {
+        "en_US": "Bard",
+        "tr_TR": "Bard"
+      },
+      "titles": {
+        "en_US": "the Wandering Caretaker",
+        "tr_TR": "Kozmik Koruyucu"
+      },
+      "portrait": {
+        "file": "Bard.png",
+        "size": 128,
+        "bytes": 31628,
+        "sha256": "18ee517f6453831c0730d73cbf1628001e53a5acced928d4d78e34a28051094d"
+      }
+    },
+    {
+      "id": "497",
+      "token": "Rakan",
+      "names": {
+        "en_US": "Rakan",
+        "tr_TR": "Rakan"
+      },
+      "titles": {
+        "en_US": "The Charmer",
+        "tr_TR": "Gönülçelen"
+      },
+      "portrait": {
+        "file": "Rakan.png",
+        "size": 128,
+        "bytes": 28472,
+        "sha256": "b0252249ed33b226421595e5cf4f7a6b4e4fbe9441140e65cee05f82463f87fd"
+      }
+    },
+    {
+      "id": "498",
+      "token": "Xayah",
+      "names": {
+        "en_US": "Xayah",
+        "tr_TR": "Xayah"
+      },
+      "titles": {
+        "en_US": "the Rebel",
+        "tr_TR": "Asi"
+      },
+      "portrait": {
+        "file": "Xayah.png",
+        "size": 128,
+        "bytes": 26882,
+        "sha256": "4ecd1e37697ebc5ee54ca05f1914101ee49be334798287bb8a432f8dd42a5b3d"
+      }
+    },
+    {
+      "id": "516",
+      "token": "Ornn",
+      "names": {
+        "en_US": "Ornn",
+        "tr_TR": "Ornn"
+      },
+      "titles": {
+        "en_US": "The Fire below the Mountain",
+        "tr_TR": "Dağın Kalbindeki Ateş"
+      },
+      "portrait": {
+        "file": "Ornn.png",
+        "size": 128,
+        "bytes": 25086,
+        "sha256": "91374f0919871a6490ac7b8ff9b073efb8b6a797f28302cc3751294c47c58d6e"
+      }
+    },
+    {
+      "id": "517",
+      "token": "Sylas",
+      "names": {
+        "en_US": "Sylas",
+        "tr_TR": "Sylas"
+      },
+      "titles": {
+        "en_US": "the Unshackled",
+        "tr_TR": "İsyanın Zinciri"
+      },
+      "portrait": {
+        "file": "Sylas.png",
+        "size": 128,
+        "bytes": 27292,
+        "sha256": "3e724fcd4fffd0b36ea3dd2a60d7d3ed9aeb20ebc5e2dec2e8019b31c3097647"
+      }
+    },
+    {
+      "id": "518",
+      "token": "Neeko",
+      "names": {
+        "en_US": "Neeko",
+        "tr_TR": "Neeko"
+      },
+      "titles": {
+        "en_US": "the Curious Chameleon",
+        "tr_TR": "Meraklı Bukalemun"
+      },
+      "portrait": {
+        "file": "Neeko.png",
+        "size": 128,
+        "bytes": 28615,
+        "sha256": "0fd600e0aeeca36f9245bcbc02ca666a2493b2b68a60ecd298a2ad26c33c8a92"
+      }
+    },
+    {
+      "id": "523",
+      "token": "Aphelios",
+      "names": {
+        "en_US": "Aphelios",
+        "tr_TR": "Aphelios"
+      },
+      "titles": {
+        "en_US": "the Weapon of the Faithful",
+        "tr_TR": "İtikatın Silahı"
+      },
+      "portrait": {
+        "file": "Aphelios.png",
+        "size": 128,
+        "bytes": 25225,
+        "sha256": "1db20831bdc7a01918adac84c3afffe3ce4ea8e2f2bee54d70dec220bd1ea6fc"
+      }
+    },
+    {
+      "id": "526",
+      "token": "Rell",
+      "names": {
+        "en_US": "Rell",
+        "tr_TR": "Rell"
+      },
+      "titles": {
+        "en_US": "the Iron Maiden",
+        "tr_TR": "Demir İrade"
+      },
+      "portrait": {
+        "file": "Rell.png",
+        "size": 128,
+        "bytes": 29915,
+        "sha256": "47c0724d3b71c8b4d2ae4eed8d3b793550e1f4ef0e2bf3807696c6bf2ebaa91c"
+      }
+    },
+    {
+      "id": "555",
+      "token": "Pyke",
+      "names": {
+        "en_US": "Pyke",
+        "tr_TR": "Pyke"
+      },
+      "titles": {
+        "en_US": "the Bloodharbor Ripper",
+        "tr_TR": "Kanlırıhtım'ın Öcü"
+      },
+      "portrait": {
+        "file": "Pyke.png",
+        "size": 128,
+        "bytes": 29162,
+        "sha256": "384a69fbcbfed183b2ef591923e51cb56d5f55835a4dae2da716f858cd8a7a6f"
+      }
+    },
+    {
+      "id": "711",
+      "token": "Vex",
+      "names": {
+        "en_US": "Vex",
+        "tr_TR": "Vex"
+      },
+      "titles": {
+        "en_US": "the Gloomist",
+        "tr_TR": "Kasvetperver"
+      },
+      "portrait": {
+        "file": "Vex.png",
+        "size": 128,
+        "bytes": 29332,
+        "sha256": "aaa93d7fab2d5d469778128ccdbe59bde00e601da065d17e3ae7bce4fe53c758"
+      }
+    },
+    {
+      "id": "777",
+      "token": "Yone",
+      "names": {
+        "en_US": "Yone",
+        "tr_TR": "Yone"
+      },
+      "titles": {
+        "en_US": "the Unforgotten",
+        "tr_TR": "Unutulmayan Kılıç"
+      },
+      "portrait": {
+        "file": "Yone.png",
+        "size": 128,
+        "bytes": 26864,
+        "sha256": "cc02f91c39f7336562fb8fa5792eeaeeb1540517a54e7713f7c70732add51c6d"
+      }
+    },
+    {
+      "id": "799",
+      "token": "Ambessa",
+      "names": {
+        "en_US": "Ambessa",
+        "tr_TR": "Ambessa"
+      },
+      "titles": {
+        "en_US": "Matriarch of War",
+        "tr_TR": "Savaş Maderşahı"
+      },
+      "portrait": {
+        "file": "Ambessa.png",
+        "size": 128,
+        "bytes": 20689,
+        "sha256": "ce2bf0adfc1cb9e46430f318e73ec1c0bf257e5afe84b584acb88f15bfdb3646"
+      }
+    },
+    {
+      "id": "800",
+      "token": "Mel",
+      "names": {
+        "en_US": "Mel",
+        "tr_TR": "Mel"
+      },
+      "titles": {
+        "en_US": "the Soul's Reflection",
+        "tr_TR": "Ruhun Yansıması"
+      },
+      "portrait": {
+        "file": "Mel.png",
+        "size": 128,
+        "bytes": 29534,
+        "sha256": "e464fe1e53f45f3c603cdf1bab1cd182ce6a429840e008d30ed41411d4a68ea0"
+      }
+    },
+    {
+      "id": "804",
+      "token": "Yunara",
+      "names": {
+        "en_US": "Yunara",
+        "tr_TR": "Yunara"
+      },
+      "titles": {
+        "en_US": "the Unbroken Faith",
+        "tr_TR": "Yıkılmaz İtikat"
+      },
+      "portrait": {
+        "file": "Yunara.png",
+        "size": 128,
+        "bytes": 39524,
+        "sha256": "1502b9641f838af84749a8b10db447942fa8f1661c1fc9c3d43330489427a9d5"
+      }
+    },
+    {
+      "id": "805",
+      "token": "Locke",
+      "names": {
+        "en_US": "Locke",
+        "tr_TR": "Locke"
+      },
+      "titles": {
+        "en_US": "the Ashen Exorcist",
+        "tr_TR": "Kefaretin Külleri"
+      },
+      "portrait": {
+        "file": "Locke.png",
+        "size": 128,
+        "bytes": 36247,
+        "sha256": "f05b0779ef6873f798d42f0bff433d54a7ba761d487ef36dd3de0c32bdf98d28"
+      }
+    },
+    {
+      "id": "875",
+      "token": "Sett",
+      "names": {
+        "en_US": "Sett",
+        "tr_TR": "Sett"
+      },
+      "titles": {
+        "en_US": "the Boss",
+        "tr_TR": "Patron"
+      },
+      "portrait": {
+        "file": "Sett.png",
+        "size": 128,
+        "bytes": 26531,
+        "sha256": "95823a0688664a52d1d46ebb0392c3cc45e26ab7e7a2510292a4f36239d9eea0"
+      }
+    },
+    {
+      "id": "876",
+      "token": "Lillia",
+      "names": {
+        "en_US": "Lillia",
+        "tr_TR": "Lillia"
+      },
+      "titles": {
+        "en_US": "the Bashful Bloom",
+        "tr_TR": "Narin Gonca"
+      },
+      "portrait": {
+        "file": "Lillia.png",
+        "size": 128,
+        "bytes": 28814,
+        "sha256": "b270de6af7ec29bb2fb91d6effec79f3c0b6d93811315dc54d101ee55f61fb31"
+      }
+    },
+    {
+      "id": "887",
+      "token": "Gwen",
+      "names": {
+        "en_US": "Gwen",
+        "tr_TR": "Gwen"
+      },
+      "titles": {
+        "en_US": "The Hallowed Seamstress",
+        "tr_TR": "Kutlu Terzi"
+      },
+      "portrait": {
+        "file": "Gwen.png",
+        "size": 128,
+        "bytes": 31229,
+        "sha256": "a7bba2bc0970bc5098396a4578a2cb72908630125011502bd2c0ee183ceb29d9"
+      }
+    },
+    {
+      "id": "888",
+      "token": "Renata",
+      "names": {
+        "en_US": "Renata Glasc",
+        "tr_TR": "Renata Glasc"
+      },
+      "titles": {
+        "en_US": "the Chem-Baroness",
+        "tr_TR": "Kimya Baronesi"
+      },
+      "portrait": {
+        "file": "Renata.png",
+        "size": 128,
+        "bytes": 27669,
+        "sha256": "59f70a9f29de3a7740594e7f0a635e2d75f7e32b44c04f1d5b2576e91494baf0"
+      }
+    },
+    {
+      "id": "893",
+      "token": "Aurora",
+      "names": {
+        "en_US": "Aurora",
+        "tr_TR": "Aurora"
+      },
+      "titles": {
+        "en_US": "the Witch Between Worlds",
+        "tr_TR": "Dünyalar Arasındaki Cadı"
+      },
+      "portrait": {
+        "file": "Aurora.png",
+        "size": 128,
+        "bytes": 31037,
+        "sha256": "cb291047d565205ffe91bbbd3fc34592452b2f55b7706430a31c8ac188d99a33"
+      }
+    },
+    {
+      "id": "895",
+      "token": "Nilah",
+      "names": {
+        "en_US": "Nilah",
+        "tr_TR": "Nilah"
+      },
+      "titles": {
+        "en_US": "the Joy Unbound",
+        "tr_TR": "Dizginsiz Mutluluk"
+      },
+      "portrait": {
+        "file": "Nilah.png",
+        "size": 128,
+        "bytes": 28372,
+        "sha256": "564103bc6f32863242ea0d39fc40eb39c70cf4a1f28297c756f83d44195048b2"
+      }
+    },
+    {
+      "id": "897",
+      "token": "KSante",
+      "names": {
+        "en_US": "K'Sante",
+        "tr_TR": "K'Sante"
+      },
+      "titles": {
+        "en_US": "the Pride of Nazumah",
+        "tr_TR": "Nazumah'nın Gururu"
+      },
+      "portrait": {
+        "file": "KSante.png",
+        "size": 128,
+        "bytes": 25880,
+        "sha256": "d7d62b07df5b66497195c68e3e2bbdc8c3d6078066aa2ed170cfbcb0fc2f5ddf"
+      }
+    },
+    {
+      "id": "901",
+      "token": "Smolder",
+      "names": {
+        "en_US": "Smolder",
+        "tr_TR": "Smolder"
+      },
+      "titles": {
+        "en_US": "the Fiery Fledgling",
+        "tr_TR": "Yavru Alev"
+      },
+      "portrait": {
+        "file": "Smolder.png",
+        "size": 128,
+        "bytes": 29635,
+        "sha256": "8a7ffc62f2fe7904aee014201fe75e138b2bf82710d2bc3a6cf34d50d171e076"
+      }
+    },
+    {
+      "id": "902",
+      "token": "Milio",
+      "names": {
+        "en_US": "Milio",
+        "tr_TR": "Milio"
+      },
+      "titles": {
+        "en_US": "The Gentle Flame",
+        "tr_TR": "Alevin Şefkati"
+      },
+      "portrait": {
+        "file": "Milio.png",
+        "size": 128,
+        "bytes": 27199,
+        "sha256": "86517cc10c6c5670dcd6821a2e5c7bbb9e16aac597cda5d04578933bd5861343"
+      }
+    },
+    {
+      "id": "904",
+      "token": "Zaahen",
+      "names": {
+        "en_US": "Zaahen",
+        "tr_TR": "Zaahen"
+      },
+      "titles": {
+        "en_US": "The Unsundered",
+        "tr_TR": "Daimi"
+      },
+      "portrait": {
+        "file": "Zaahen.png",
+        "size": 128,
+        "bytes": 40550,
+        "sha256": "2028854176d35cf2f1f926044f071bcd0b7cc8eed839590296e64852bedd35d4"
+      }
+    },
+    {
+      "id": "910",
+      "token": "Hwei",
+      "names": {
+        "en_US": "Hwei",
+        "tr_TR": "Hwei"
+      },
+      "titles": {
+        "en_US": "the Visionary",
+        "tr_TR": "Vizyoner"
+      },
+      "portrait": {
+        "file": "Hwei.png",
+        "size": 128,
+        "bytes": 24613,
+        "sha256": "c8aeb272d4f4990ee87b7b7f857840d214e99f1707c9aebb6529ac6e0bc5f5ff"
+      }
+    },
+    {
+      "id": "950",
+      "token": "Naafiri",
+      "names": {
+        "en_US": "Naafiri",
+        "tr_TR": "Naafiri"
+      },
+      "titles": {
+        "en_US": "the Hound of a Hundred Bites",
+        "tr_TR": "Yüz Çeneli Tazı"
+      },
+      "portrait": {
+        "file": "Naafiri.png",
+        "size": 128,
+        "bytes": 23851,
+        "sha256": "75a82287766d7bc333305390675eb5bd3a0b7522d0a69a46543e7bdc301a4ed7"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "game": "valorant",
+  "poolType": "tournament",
+  "patchVersion": "13.05",
+  "effectiveDate": "2026-09-24",
+  "lastVerifiedAt": "2026-12-07",
+  "sourceUrls": [
+    "https://cdn.sanity.io/files/dsfx7636/news_live/b476c425bfe9d5235d438ade60674e3e4cac36a9.pdf",
+    "https://cdn.sanity.io/files/dsfx7636/news_live/f600a428dbcb54cff5814750f4c4be2b699d7934.pdf"
+  ],
+  "maps": [
+    {
+      "id": "split",
+      "name": "Split"
+    },
+    {
+      "id": "summit",
+      "name": "Summit"
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset"
+    },
+    {
+      "id": "haven",
+      "name": "Haven"
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus"
+    },
+    {
+      "id": "ascent",
+      "name": "Ascent"
+    },
+    {
+      "id": "abyss",
+      "name": "Abyss"
+    }
+  ],
+  "tournamentId": "champions-shanghai-2026"
+}

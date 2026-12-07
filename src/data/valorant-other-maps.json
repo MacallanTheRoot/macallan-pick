@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "lastVerifiedAt": "2026-12-07",
+  "maps": [
+    {
+      "id": "district",
+      "name": "District",
+      "mode": "tdm",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-team-deathmatch-101/"
+    },
+    {
+      "id": "kasbah",
+      "name": "Kasbah",
+      "mode": "tdm",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-team-deathmatch-101/"
+    },
+    {
+      "id": "piazza",
+      "name": "Piazza",
+      "mode": "tdm",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-team-deathmatch-101/"
+    },
+    {
+      "id": "drift",
+      "name": "Drift",
+      "mode": "tdm",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-7-12/"
+    },
+    {
+      "id": "glitch",
+      "name": "Glitch",
+      "mode": "tdm",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-9-08/"
+    },
+    {
+      "id": "skirmish-a",
+      "name": "Skirmish A",
+      "mode": "skirmish",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-11-07/"
+    },
+    {
+      "id": "skirmish-b",
+      "name": "Skirmish B",
+      "mode": "skirmish",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-11-07/"
+    },
+    {
+      "id": "skirmish-c",
+      "name": "Skirmish C",
+      "mode": "skirmish",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-11-07/"
+    },
+    {
+      "id": "skirmish-d",
+      "name": "Skirmish D",
+      "mode": "skirmish",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-12-10/"
+    },
+    {
+      "id": "skirmish-e",
+      "name": "Skirmish E",
+      "mode": "skirmish",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-12-10/"
+    },
+    {
+      "id": "gauntlet",
+      "name": "Gauntlet",
+      "mode": "gauntlet",
+      "sourceUrl": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-06/"
+    },
+    {
+      "id": "the-range",
+      "name": "The Range",
+      "mode": "practice",
+      "sourceUrl": "https://wiki.playvalorant.com/en-us/Maps"
+    }
+  ]
+}

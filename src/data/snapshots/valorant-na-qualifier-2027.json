@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "game": "valorant",
+  "poolType": "tournament",
+  "patchVersion": null,
+  "effectiveDate": "2026-11-05",
+  "lastVerifiedAt": "2026-12-07",
+  "sourceUrls": [
+    "https://cdn.sanity.io/files/dsfx7636/news_live/3c512f7cb9f62b2062abe1244b862ebed09f3b2d.pdf",
+    "https://cdn.sanity.io/files/dsfx7636/news_live/df2d3c161a9878583b3ca7f9c4d95d122bcde8f0.pdf"
+  ],
+  "maps": [
+    {
+      "id": "abyss",
+      "name": "Abyss"
+    },
+    {
+      "id": "bind",
+      "name": "Bind"
+    },
+    {
+      "id": "corrode",
+      "name": "Corrode"
+    },
+    {
+      "id": "haven",
+      "name": "Haven"
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus"
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset"
+    },
+    {
+      "id": "summit",
+      "name": "Summit"
+    }
+  ],
+  "tournamentId": "vct-americas-kickoff-na-qualifier-2027"
+}

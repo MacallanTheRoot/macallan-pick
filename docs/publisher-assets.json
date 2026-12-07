@@ -1,0 +1,87 @@
+{
+  "mapPhotographyInventory": "map-assets.json",
+  "valorantMapPhotographyInventory": "valorant-map-assets.json",
+  "assets": [
+    {
+      "file": "artifacts/publisher-art/Ashe_0.jpg",
+      "title": "Ashe",
+      "category": "Champion splash / League cover",
+      "source": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Ashe_0.jpg",
+      "owner": "Riot Games",
+      "policies": [
+        "https://developer.riotgames.com/policies/general",
+        "https://developer.riotgames.com/docs/lol#data-dragon",
+        "https://www.riotgames.com/en/legal"
+      ],
+      "restrictions": "Use within the independent noncommercial product under Riot policies. No separate sublicense or standalone asset distribution. Product registration and audit required.",
+      "status": "Official source and bytes verified; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "bytes": 155309,
+      "sha256": "2c8ca3fcf121d7c8fe88bfe88f07062ee3a7bbc44674e95e0105d9bacdc09035"
+    },
+    {
+      "file": "artifacts/publisher-art/map11.png",
+      "title": "Summoner’s Rift",
+      "category": "Map illustration",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.1.1/img/map/map11.png",
+      "owner": "Riot Games",
+      "policies": [
+        "https://developer.riotgames.com/policies/general",
+        "https://developer.riotgames.com/docs/lol#data-dragon",
+        "https://www.riotgames.com/en/legal"
+      ],
+      "restrictions": "Use within the independent noncommercial product under Riot policies. No separate sublicense or standalone asset distribution. Product registration and audit required.",
+      "status": "Official source and bytes verified; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "bytes": 67366,
+      "sha256": "d5cdcf93ee285cb6887648468063105002d669f5e005a6691b763ade61fb74ce"
+    },
+    {
+      "file": "artifacts/publisher-art/haven.png",
+      "title": "Haven",
+      "category": "Map banner / game selector",
+      "source": "https://valorant.dyn.riotcdn.net/x/content-catalog/PublicContentCatalog-release-08.09.zip",
+      "owner": "Riot Games",
+      "policies": [
+        "https://developer.riotgames.com/policies/general",
+        "https://developer.riotgames.com/docs/valorant#assets",
+        "https://www.riotgames.com/en/legal"
+      ],
+      "restrictions": "Use within the independent noncommercial product under Riot policies. No separate sublicense or standalone asset distribution. Product registration and audit required.",
+      "status": "Official source and bytes verified; product audit pending",
+      "verifiedAt": "2026-12-07",
+      "bytes": 105877,
+      "sha256": "31b493cc0ea4ef79445d8c39c8bfa4bf12f07816562384c5acc2d3656d69d2fb",
+      "member": "Maps/2BEE0DC9-4FFE-519B-1CBD-7FBE763A6047_listview.png",
+      "storedMemberDataOffset": 79481427
+    },
+    {
+      "file": "src/assets/arena.webp",
+      "category": "CS2 cover photograph",
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/ss_2254a50f27951fb9028bc00b93a7f2ed7aac1e13.1920x1080.jpg?t=1793054556",
+      "owner": "Valve",
+      "policies": [
+        "https://store.steampowered.com/subscriber_agreement/#2"
+      ],
+      "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+      "status": "Reviewed local rendition",
+      "verifiedAt": "2026-12-07",
+      "bytes": 125360,
+      "sha256": "eae96317749de5ee7105b653ccdedb40c605e70d356551c8c19f8f45f13a6099"
+    },
+    {
+      "file": "src/assets/cs2.webp",
+      "category": "CS2 cover photograph",
+      "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/4ef95eed5fcd98c576bf13e024bc6c845b622132/ss_4ef95eed5fcd98c576bf13e024bc6c845b622132.1920x1080.jpg?t=1793054556",
+      "owner": "Valve",
+      "policies": [
+        "https://store.steampowered.com/subscriber_agreement/#2"
+      ],
+      "restrictions": "Noncommercial fan-work composition; publisher retains rights.",
+      "status": "Reviewed local rendition",
+      "verifiedAt": "2026-12-07",
+      "bytes": 138634,
+      "sha256": "9699f51b2208737d87bec070831262f276eac41ad3a89ad1992fcf898f590950"
+    }
+  ]
+}

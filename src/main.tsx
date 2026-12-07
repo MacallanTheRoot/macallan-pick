@@ -1,0 +1,11 @@
+import { createRoot } from 'react-dom/client'
+import './locales'
+import './styles.css'
+import './features/cs2/studio.css'
+import { App } from './App'
+createRoot(document.getElementById('root')!).render(<App />)
+import './journey.css'
+import './features/cs2/arena.css'
+import './features/cs2/center.css'
+import './features/cs2/refinement.css'
+import './platform.css'
