@@ -59,9 +59,11 @@
 }
 .center-import label {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 8px;
 }
-.center-import input {
+.center-import :is(input, select) {
+  min-width: 0;
   max-width: 100%;
 }
 .result-grid {

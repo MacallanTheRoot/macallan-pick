@@ -83,6 +83,24 @@ test('Turkish navigation, credits and empty Match Center fit the release matrix'
   }
 })
 
+test('Match Center keeps the native import control inside a 320px viewport', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 })
+  await page.goto('./#/cs2/matches')
+  // Native file inputs size themselves from the platform's font metrics.
+  await page.addStyleTag({ content: 'input[type=file] { font: 14px/21px "DejaVu Sans", sans-serif; }' })
+  const input = page.locator('.center-import input[type=file]')
+  await expect(input).toBeVisible()
+  await expect(input).toBeEnabled()
+  for (const language of ['English', 'Türkçe']) {
+    await page.getByRole('button', { name: language, exact: true }).click()
+    expect(await input.evaluate((el) => {
+      const label = el.closest('label')!
+      return el.getBoundingClientRect().right <= label.getBoundingClientRect().right
+    })).toBe(true)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
+  }
+})
+
 test('official art and publisher notices resolve under the production base', async ({
   page,
 }) => {
