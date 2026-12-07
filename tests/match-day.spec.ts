@@ -3,6 +3,7 @@ import AxeBuilder from '@axe-core/playwright'
 import { mkdir, readFile } from 'node:fs/promises'
 import { viewports } from './matrix'
 import assets from '../docs/map-assets.json' with { type: 'json' }
+import { coinTiming } from '../src/features/coin/timing'
 
 test.use({ actionTimeout: 10_000 })
 
@@ -248,8 +249,12 @@ for (const [width, height] of viewports) {
     await expect(page.locator('[data-coin-design="team"]')).toHaveCount(1)
     await expect(turnTimer(page)).toHaveCount(0)
     await capture('06-coin-ready')
+    await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 1000))
     await page.getByRole('button', { name: 'Flip coin', exact: true }).click()
+    await expect(page.locator('.coin-stage')).toHaveAttribute('data-phase', 'flipping')
+    await page.clock.fastForward(coinTiming.reveal)
     await expect(page.getByRole('heading', { name: /chooses the order/ })).toBeVisible()
+    await page.clock.resume()
     await capture('07-coin-reveal')
     await page.getByRole('button', { name: 'Team A', exact: true }).click()
     await expect(turnTimer(page)).toBeVisible()

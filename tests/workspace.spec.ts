@@ -1,6 +1,7 @@
 import { test, expect, type Page } from '@playwright/test'
 import { mkdir, readFile } from 'node:fs/promises'
 import { evidence, viewports } from './matrix'
+import { coinTiming } from '../src/features/coin/timing'
 const screenshots = () => evidence() + '/cs2'
 async function openSetup(page: Page) {
   await page.goto('./#/cs2')
@@ -300,12 +301,17 @@ test('commits the face before animation; quota errors preserve the session', asy
   page,
 }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' })
+  await page.addInitScript(() => {
+    localStorage.setItem('macallan.preferences.v1', JSON.stringify({ coinPresentation: 'lightweight' }))
+  })
   await openSetup(page)
   await page
     .getByRole('combobox', { name: 'Starting order', exact: true })
     .selectOption('coin')
   await page.getByRole('button', { name: 'Start with this pool' }).click()
   await expect(page.getByRole('button', { name: 'Flip coin' })).toBeVisible()
+  await page.clock.install()
+  await page.clock.pauseAt(new Date(await page.evaluate(() => Date.now()) + 1000))
   const result = await page.evaluate(() => {
     const button = document.querySelector<HTMLButtonElement>(
       '.order-board .action',
@@ -316,6 +322,8 @@ test('commits the face before animation; quota errors preserve the session', asy
   })
   expect(['heads', 'tails']).toContain(result.coin)
   expect(result.first).toBeNull()
+  await page.clock.fastForward(coinTiming.reveal - 1)
+  await expect(page.locator('.coin-stage')).toHaveAttribute('data-phase', 'flipping')
   await expect(
     page.getByRole('heading', { name: /chooses the order/ }),
   ).toHaveCount(0)
@@ -323,6 +331,8 @@ test('commits the face before animation; quota errors preserve the session', asy
     page.getByRole('button', { name: 'Coin in motion' }),
   ).toBeDisabled()
   await page.reload()
+  await page.clock.resume()
+  await expect(page.locator('.coin-stage')).toHaveAttribute('data-displayed-face', result.coin)
   await page.evaluate(() => {
     Storage.prototype.setItem = () => {
       throw new DOMException('full', 'QuotaExceededError')
@@ -334,6 +344,22 @@ test('commits the face before animation; quota errors preserve the session', asy
     () => JSON.parse(localStorage.getItem('macallan.cs2.workspace.v2')!).match,
   )
   expect(unchanged).toEqual(result)
+})
+
+test('tournament setup fits long Turkish names and wider action labels at 320px', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 })
+  await page.goto('./#/cs2/setup')
+  await page.getByRole('button', { name: 'Türkçe' }).click()
+  await page.locator('#team-A').fill('Kuzey Yıldızı Turnuva Takımı')
+  await page.locator('#team-B').fill('İstanbul Şampiyonlar Takımı')
+  await page.addStyleTag({ content: '.studio .journey-actions button { font: 18px "DejaVu Sans", sans-serif; }' })
+  const actions = page.locator('.journey-actions button')
+  await expect(actions).toHaveCount(2)
+  for (const action of await actions.all()) {
+    await expect(action).toBeEnabled()
+    expect(await action.evaluate((el) => el.getBoundingClientRect().right)).toBeLessThanOrEqual(320)
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320)
 })
 
 test('guided draft, back navigation, resume and safe replacement', async ({

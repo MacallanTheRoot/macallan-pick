@@ -195,6 +195,7 @@ for (const scenario of ['default heads', 'explicit tails', 'reduced motion']) {
     })
     await page.addInitScript(
       (byte) => {
+        localStorage.setItem('macallan.preferences.v1', JSON.stringify({ coinPresentation: 'lightweight' }))
         const original = crypto.getRandomValues.bind(crypto)
         crypto.getRandomValues = (array) => {
           if (array instanceof Uint8Array && array.length === 1) {
@@ -253,8 +254,12 @@ for (const scenario of ['default heads', 'explicit tails', 'reduced motion']) {
       await expect(page.locator('.mint.spinning')).toBeVisible()
       await expect(page.locator('.order-choice .action')).toBeDisabled()
       await expect(page.locator('.face-result')).toHaveCount(0)
-      if (turkish) await page.reload()
-      else await page.clock.fastForward(coinTiming.reveal + 20)
+      if (turkish) {
+        await page.reload()
+      } else {
+        await page.clock.fastForward(coinTiming.reveal)
+        await expect(page.locator('.coin-stage')).toHaveAttribute('data-phase', 'revealed')
+      }
       await page.clock.resume()
     } else await expect(page.locator('.mint.spinning')).toHaveCount(0)
     await expect(page.locator('.face-result')).toContainText(winner)

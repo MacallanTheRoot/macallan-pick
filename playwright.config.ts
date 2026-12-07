@@ -1,10 +1,20 @@
 import { defineConfig } from '@playwright/test'
+
+const ci = !!process.env.CI
+const port = Number(process.env.PLAYWRIGHT_PREVIEW_PORT ?? 4173)
+const baseURL = 'http://localhost:' + port + '/macallan-pick/'
+
 export default defineConfig({
   testDir: './tests',
   outputDir: 'artifacts/test-results',
+  reporter: ci
+    ? [['line'], ['json', { outputFile: 'artifacts/playwright-report/results.json' }]]
+    : 'list',
   use: {
-    baseURL: 'http://localhost:4173/macallan-pick/',
+    baseURL,
     headless: true,
+    screenshot: 'only-on-failure',
+    trace: 'retain-on-failure',
   },
   projects: [
     {
@@ -18,10 +28,10 @@ export default defineConfig({
     },
     { name: 'firefox', use: { browserName: 'firefox' } },
   ],
-  workers: 4,
+  workers: ci ? 2 : 4,
   webServer: {
-    command: 'npm run preview -- --host localhost --port 4173 --strictPort',
-    url: 'http://localhost:4173/macallan-pick/',
-    reuseExistingServer: !process.env.CI,
+    command: 'npm run preview -- --host localhost --port ' + port + ' --strictPort',
+    url: baseURL,
+    reuseExistingServer: !ci,
   },
 })
