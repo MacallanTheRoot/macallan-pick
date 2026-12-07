@@ -31,7 +31,14 @@ async function leagueCoin(page: Page) {
   await expect(toss(page)).toBeVisible()
 }
 async function headlessWebGL(page: Page) {
-  return page.evaluate(() => Boolean(document.createElement('canvas').getContext('webgl2')))
+  return page.evaluate(() => {
+    const canvas = document.createElement('canvas')
+    canvas.width = canvas.height = 1
+    const context = canvas.getContext('webgl2')
+    const available = !!context && !context.isContextLost()
+    context?.getExtension('WEBGL_lose_context')?.loseContext()
+    return available
+  })
 }
 
 async function rasterStats(page: Page) {
@@ -136,6 +143,14 @@ test('the committed VALORANT face survives leaving during flight and a subsequen
 })
 
 test('unsupported WebGL and the explicit lightweight preference both settle the committed result', async ({ page }) => {
+  const unexpected: string[] = []
+  page.on('pageerror', (error) => unexpected.push(error.message))
+  page.on('console', (message) => {
+    if (message.type() === 'error') unexpected.push(message.text())
+  })
+  page.on('request', (request) => {
+    if (/\/(?:Scene-[^/]+\.js|[^/]+\.glb)$/.test(request.url())) unexpected.push(request.url())
+  })
   await page.addInitScript(() => {
     const get = HTMLCanvasElement.prototype.getContext
     Object.defineProperty(HTMLCanvasElement.prototype, 'getContext', { value(this: HTMLCanvasElement, kind: string, ...args: unknown[]) {
@@ -159,6 +174,34 @@ test('unsupported WebGL and the explicit lightweight preference both settle the 
   await expect(stage(page).locator('canvas')).toHaveCount(0)
   await expect(stage(page)).toHaveAttribute('data-displayed-face', 'heads')
   expect(await draws(page)).toBe(1)
+  expect(unexpected).toEqual([])
+})
+
+test('a throwing WebGL2 probe is cached across coin routes without mounting the renderer', async ({ page }) => {
+  const models: string[] = []
+  page.on('request', (request) => {
+    if (request.url().endsWith('.glb')) models.push(request.url())
+  })
+  await page.addInitScript(() => {
+    const original = HTMLCanvasElement.prototype.getContext
+    Object.defineProperty(HTMLCanvasElement.prototype, 'getContext', {
+      value(this: HTMLCanvasElement, kind: string, ...args: unknown[]) {
+        if (kind === 'webgl2') {
+          sessionStorage.setItem('webgl-probes', String(Number(sessionStorage.getItem('webgl-probes')) + 1))
+          throw new Error('WebGL2 disabled by the browser')
+        }
+        return Reflect.apply(original, this, [kind, ...args])
+      },
+    })
+  })
+  for (const game of ['cs2', 'valorant']) {
+    await page.goto(base + game + '/tools/coin')
+    await expect(toss(page)).toBeEnabled()
+    await expect(stage(page)).toHaveAttribute('data-coin-renderer', 'lightweight')
+    await expect(stage(page).locator('canvas')).toHaveCount(0)
+  }
+  expect(await page.evaluate(() => sessionStorage.getItem('webgl-probes'))).toBe('1')
+  expect(models).toEqual([])
 })
 
 test('GLB failure and lost context keep the result independent of the renderer', async ({ page }) => {

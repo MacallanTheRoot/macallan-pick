@@ -1,4 +1,4 @@
-import { Component, lazy, Suspense, useState, type CSSProperties, type ReactNode } from 'react'
+import { Component, lazy, Suspense, useEffect, useState, type CSSProperties, type ReactNode } from 'react'
 import type { CoinDesign } from '../games/coinDesign'
 import type { TeamIdentity } from '../games/team'
 import { marks } from '../cs2/emblems'
@@ -6,6 +6,7 @@ import { teamEmblem } from '../cs2/match'
 import { useText } from '../cs2/UI'
 import { usePreferences } from '../preferences/preferences'
 import { coinTiming, type CoinFace, type CoinFlight } from './timing'
+import { supportsCoinWebGL } from './webgl'
 import './coin.css'
 
 const Scene = lazy(() => import('./Scene'))
@@ -34,11 +35,15 @@ export function Coin({
 }) {
   const { t } = useText()
   const presentation = usePreferences((prefs) => prefs.coinPresentation)
+  const [supports3D, setSupports3D] = useState(false)
+  useEffect(() => {
+    if (presentation === '3d') setSupports3D(supportsCoinWebGL())
+  }, [presentation])
   const model = design === 'classic' ? 'classic' : game
   const [view, setView] = useState<{ model: string; state: 'ready' | 'failed'; at?: number }>()
   const state = view?.model === model ? view.state : undefined
   const moving = flight !== null
-  const canRender = presentation === '3d' && state !== 'failed'
+  const canRender = presentation === '3d' && supports3D && state !== 'failed'
   const renderScene = canRender && (!moving || state === 'ready')
   const visible = canRender && state === 'ready' && (!flight || (view?.at ?? Infinity) <= flight.started + 145)
   const mode = visible ? '3d' : canRender && !state ? 'loading' : 'lightweight'
