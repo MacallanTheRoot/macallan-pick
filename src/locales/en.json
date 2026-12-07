@@ -615,6 +615,7 @@
     "portalNotice": "Macallan Pick isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.",
     "about": "About Macallan Pick",
     "intro": "Macallan Pick is a free, independent tournament utility for Counter-Strike 2, VALORANT and League of Legends.",
+    "riotStatus": "Riot Developer Portal registration and product audit are pending. Macallan Pick is free and has no monetization.",
     "riotArt": "Ashe, the Summoner’s Rift icon and League champion portraits come from Data Dragon. The Haven banner comes from the VALORANT Public Content Catalog. The map photographs come from Riot’s official VALORANT gallery. Riot Games retains the rights to these images.",
     "portal": "Developer product policies",
     "valorantCatalog": "VALORANT Public Content Catalog",
@@ -625,7 +626,9 @@
     "publisherList": "Publisher artwork inventory (JSON)",
     "mapList": "CS2 map inventory (JSON)",
     "dependencies": "Code and third-party dependencies",
-    "original": "The original Macallan Pick code has no public software license. Dependencies retain their own licenses. Publisher artwork carries no sublicense from Macallan Pick.",
+    "original": "The MIT license covers Macallan Pick’s original source code and technical documentation. The brand, logo, coin artwork and team emblems have separate terms. Publisher assets, fonts and dependencies retain their own terms.",
+    "sourceLicense": "MIT source-code license",
+    "assetLicenses": "Artwork and asset permissions",
     "dependencyList": "Bundled dependency notices",
     "fonts": "Fonts and icons",
     "fontTerms": "Barlow Condensed and IBM Plex Mono use the SIL Open Font License. The icon set comes from Lucide and the input component derives from shadcn/ui."

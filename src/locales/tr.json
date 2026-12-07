@@ -615,6 +615,7 @@
     "portalNotice": "Macallan Pick, Riot Games tarafından desteklenmemektedir ve Riot Games’in ya da Riot Games ürünlerinin yapımında veya yönetiminde resmî olarak yer alan herhangi bir kişinin görüşlerini yansıtmaz. Riot Games ve ilgili tüm ürünler, Riot Games, Inc. şirketinin ticari markaları veya tescilli ticari markalarıdır.",
     "about": "Macallan Pick hakkında",
     "intro": "Macallan Pick, Counter-Strike 2, VALORANT ve League of Legends için ücretsiz ve bağımsız bir turnuva aracıdır.",
+    "riotStatus": "Riot Geliştirici Portalı kaydı ve ürün incelemesi beklemede. Macallan Pick ücretsizdir ve gelir elde etmez.",
     "riotArt": "Ashe, Sihirdar Vadisi simgesi ve League şampiyon portreleri Data Dragon’dan, Haven görseli ise VALORANT içerik kataloğundan alınmıştır. Harita görselleri Riot’un resmî VALORANT galerisinden alınmıştır. Görsellerin hakları Riot Games’e aittir.",
     "portal": "Geliştirici ürün politikaları",
     "valorantCatalog": "VALORANT içerik kataloğu",
@@ -625,7 +626,9 @@
     "publisherList": "Yayıncı görselleri envanteri (JSON)",
     "mapList": "CS2 harita envanteri (JSON)",
     "dependencies": "Kod ve üçüncü taraf bağımlılıkları",
-    "original": "Macallan Pick’in özgün kodu için herkese açık bir yazılım lisansı verilmemiştir. Bağımlılıklar kendi lisanslarına tabidir. Macallan Pick, yayıncı görselleri için alt lisans vermez.",
+    "original": "MIT lisansı, Macallan Pick’in özgün kaynak kodunu ve teknik belgelerini kapsar. Marka, logo, para tasarımları ve takım amblemleri için ayrı koşullar geçerlidir. Yayıncı varlıkları, yazı tipleri ve bağımlılıklar kendi koşullarına tabidir.",
+    "sourceLicense": "MIT kaynak kodu lisansı",
+    "assetLicenses": "Görsel ve varlık izinleri",
     "dependencyList": "Dağıtılan bağımlılıkların lisans bildirimleri",
     "fonts": "Yazı tipleri ve simgeler",
     "fontTerms": "Barlow Condensed ve IBM Plex Mono, SIL Açık Yazı Tipi Lisansı ile sunulur. Simgeler Lucide’dan, giriş alanı bileşeni shadcn/ui’dan alınmıştır."

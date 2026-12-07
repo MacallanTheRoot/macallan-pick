@@ -2,7 +2,9 @@
 
 # Macallan Pick
 
-Macallan Pick is a free, independent esports tournament preparation and administration utility. Use one browser to set up a series, run a map veto or champion draft, record starting sides and hand off the result. The interface is available in English and Turkish.
+**Pick your maps. Choose your side. Play.**
+
+A free and independent esports tournament utility for Counter-Strike 2, VALORANT and League of Legends. Set up a series, run a map veto or champion draft, record starting sides and hand off the result. The interface is available in English and Turkish.
 
 | Game | Match workflow |
 | --- | --- |
@@ -62,7 +64,9 @@ CI validates the source and tests a production build. Once publication and deplo
 
 ## Legal & Credits
 
-Open **Legal & Credits** from the app footer for Riot and Valve notices, asset inventories and dependency licenses. The original source-code license is pending a maintainer decision. Third-party artwork carries its own terms. [Third-party notices](THIRD_PARTY_NOTICES.md) · [Release audit](docs/release/RELEASE_V1_FINAL.md)
+The MIT license covers original Macallan Pick source code and technical documentation. The brand, logo, Blender coin artwork and original team emblems have separate terms. Riot and Valve IP, other third-party artwork, fonts and dependencies remain subject to their respective terms. [MIT license](LICENSE) · [Asset permissions](ASSET_LICENSES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+
+Macallan Pick is an independent, noncommercial project. Riot Games does not endorse or sponsor it. Riot Developer Portal registration and the product audit remain pending. Open **Legal & Credits** in the app for the publisher notices and exact asset sources. [Release and publication status](docs/release/PUBLICATION_PREFLIGHT.md)
 
 ### Türkçe
 

@@ -1,6 +1,6 @@
 # Third-party notices
 
-The original-code license is pending maintainer approval. Publisher art, icons, fonts, third-party component code and external skills retain their own terms.
+Original Macallan Pick source code and technical documentation are licensed under MIT. The Macallan Pick branding and logo, original Blender coin artwork and original team emblems have separate terms. Publisher IP, other third-party artwork, icons, fonts, component code and external skills retain their own terms. [MIT license](LICENSE) · [Asset permissions](ASSET_LICENSES.md)
 
 ## Publisher artwork
 
@@ -27,7 +27,7 @@ The League library, draft arena, broadcast and result graphics use Riot’s stan
 
 ### VALORANT map photography
 
-The local VALORANT library, veto desk, broadcast and PNG use scenes from Riot’s official map gallery. The inventory records the original images and 26 optimized WebP renditions, with dimensions, dates and hashes. Build-time retrieval writes to the ignored publisher-art directory. Public gallery access and attribution do not establish permission for these app uses. Product registration and audit remain pending. The maintainer must confirm the permitted uses of the gallery imagery for hosted display and exported graphics, or replace it with approved artwork before distribution. [Riot map gallery](https://playvalorant.com/en-us/maps/) · [Riot fan policy](https://www.riotgames.com/en/legal) · [VALORANT asset inventory](docs/valorant-map-assets.json)
+The local VALORANT library, veto desk, broadcast and PNG use scenes from Riot’s official map gallery. The inventory records the original images and 26 optimized WebP renditions, with dimensions, dates and hashes. Build-time retrieval writes to the ignored publisher-art directory. Public gallery access and attribution do not establish permission for these app uses. Product registration and audit remain pending. The maintainer considers the artwork acceptable for the intended publication. Riot’s fan policy expressly restricts unauthorized app use of Riot IP. The Summit gallery photography and other gallery renditions are separate from the documented Public Content Catalog. Public app display and distribution require a confirmed authorization or permitted replacements. [Riot map gallery](https://playvalorant.com/en-us/maps/) · [Riot fan policy](https://www.riotgames.com/en/legal) · [VALORANT asset inventory](docs/valorant-map-assets.json)
 
 ## Code, icons and fonts
 
@@ -57,4 +57,4 @@ The README capture shows the original Macallan Pick interface and Classic coin a
 
 ## Original coin geometry
 
-The Blender models, raised marks and generated machining normal maps are original Macallan Pick work and follow the project’s current original-code and artwork licensing status. They contain no publisher logos, official faction art or sampled sound. The Vite dependency inventory includes the Three.js MIT notice and lists React Three Fiber as MIT. The full React Three Fiber notice ships separately in `licenses/React-Three-Fiber.txt`, since the installed package does not include the license text. [React Three Fiber v9.8.2 license](https://github.com/pmndrs/react-three-fiber/blob/v9.8.2/LICENSE) Blender, the Blender MCP addon and reviewed local skills are development tools outside the web distribution. [Editable files](design/coins/README.md) · [Toolchain](docs/COIN_3D_TOOLCHAIN.md)
+The Blender models, raised marks and generated machining normal maps are original Macallan Pick artwork with rights reserved. The original software that renders the coins is covered by MIT. They contain no publisher logos, official faction art or sampled sound. The Vite dependency inventory includes the Three.js MIT notice and lists React Three Fiber as MIT. The full React Three Fiber notice ships separately in `licenses/React-Three-Fiber.txt`, since the installed package does not include the license text. [React Three Fiber v9.8.2 license](https://github.com/pmndrs/react-three-fiber/blob/v9.8.2/LICENSE) Blender, the Blender MCP addon and reviewed local skills are development tools outside the web distribution. [Editable files](design/coins/README.md) · [Toolchain](docs/COIN_3D_TOOLCHAIN.md)

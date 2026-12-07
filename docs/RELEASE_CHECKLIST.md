@@ -1,6 +1,6 @@
 # Release checklist
 
-Use Node 24, npm and the checked-in lockfile. Run the release checks in the preserved development repository. See the [release audit](release/RELEASE_V1_FINAL.md) for the current evidence and gate status.
+Use Node 24, npm and the checked-in lockfile. Run the release checks in the preserved development repository. See the [technical release audit](release/RELEASE_V1_FINAL.md) for baseline evidence and the [publication preflight](release/PUBLICATION_PREFLIGHT.md) for the current gate status.
 
 ## Verify the candidate
 
@@ -29,7 +29,7 @@ git diff --check
 
 1. Register the integrated product in the Riot Developer Portal and complete its audit. Record the status and conditions for the actual League and VALORANT workflows and versions. [Registration brief](release/RIOT_REGISTRATION.md)
 2. Present the exact intended uses of the VALORANT public catalog banner, gallery photography and versioned Data Dragon assets, including static hosting, broadcast, screenshots and downloadable graphics. Confirm repository redistribution separately, including the standalone Valve map photographs and emblems. Obtain permission for any unresolved use or approve replacements and repeat verification. [Third-party notices](../THIRD_PARTY_NOTICES.md)
-3. Record the maintainer’s decision about licensing the original code. Keep the original code unlicensed pending that decision and label its status accurately.
+3. Verify the root MIT license and package metadata for original code and technical documentation. Keep the asset permissions and dependency notices alongside them. [Licensing decision](release/LICENSING.md)
 4. Approve the exact export tree. Apply the checked branch and source-history procedure below. Confirm GitHub ownership, remote state and permissions. Publishing requires all gates to pass.
 
 ## Keep development history separate
@@ -38,12 +38,12 @@ The development repository is the working history. The independent publication r
 
 - Commit and review the complete source tree in development. Export that commit with `git archive` into a new empty directory. Omit caches, local logs, customer data, credentials and the development `.git` directory. Compare the export’s Git tree hash with the approved development tree hash.
 - For a first publication, initialize an independent `main`, use the account’s verified noreply identity and commit the approved contents. Audit all reachable objects. Confirm the target owner and branch before configuring a remote. Preserve an existing remote only after verifying it belongs to the intended clean history. An unrelated remote history requires maintainer resolution.
-- For subsequent updates, export the newly approved development commit to a fresh staging directory. Apply its reviewed file additions, updates and tracked deletions to a checkout of the latest public `main`. Preserve that checkout’s own Git metadata. Stage and verify the tree hash, audit the diff and commit on top of public `main`. Keep a local record of each development commit, public commit and matching tree hash.
+- For subsequent updates, export the newly approved development commit to a fresh staging directory or transfer a reviewed binary Git diff between two matching source trees. Apply its reviewed file additions, updates and tracked deletions to a checkout of the latest public `main`. Preserve that checkout’s own Git metadata. Stage and verify the tree hash, audit the diff and commit on top of public `main`. Keep a local record of each development commit, public commit and matching tree hash.
 - Push only from the clean publication checkout. Use a normal fast-forward push after reviewing workflow triggers. Verify the remote commit, tree, README, visibility, default branch and completed CI outcome. Keep the development repository’s remotes independent.
 
 ## Deploy to Pages with separate approval
 
-GitHub pushes trigger CI with read-only contents permissions. Deployment uses a separate manual workflow. After specific approval, select **GitHub Actions** as the Pages source, dispatch **Deploy reviewed site** on the approved `main` commit and watch that run through completion. Verify the static subpath, home and game routes, Credits and a PNG download. The current audit does not include activation, dispatch or a release tag.
+GitHub pushes trigger CI with read-only contents permissions. Deployment uses a separate manual workflow. Once the asset gate is resolved and the approved branch is pushed, select **GitHub Actions** as the Pages source, dispatch **Deploy reviewed site** on the approved `main` commit and watch that run through completion. Verify the static subpath, home and game routes, Credits and a PNG download. Check the completed CI run and live Pages deployment before adding the operational URL to the README. The initial release version is the `v1.0.0-rc.1` prerelease.
 
 ## Coin acceptance
 

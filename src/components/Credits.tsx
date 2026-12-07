@@ -1,4 +1,6 @@
 import notices from '../../THIRD_PARTY_NOTICES.md?url&no-inline'
+import sourceLicense from '../../LICENSE?url&no-inline'
+import assetLicenses from '../../ASSET_LICENSES.md?url&no-inline'
 import { useTranslation } from 'react-i18next'
 import { ArrowLeft } from 'lucide-react'
 import { RiotNotice } from './RiotNotice'
@@ -44,6 +46,7 @@ export function Credits() {
       <section>
         <h2>Riot Games</h2>
         <RiotNotice canonical />
+        <p>{t('legal.riotStatus')}</p>
         <p>{t('legal.riotArt')}</p>
         <ul>
           <li>
@@ -104,7 +107,11 @@ export function Credits() {
       <section>
         <h2>{t('legal.dependencies')}</h2>
         <p>{t('legal.original')}</p>
-        <a href={base + 'dependencies.md'}>{t('legal.dependencyList')}</a>
+        <ul>
+          <li><a href={sourceLicense} download="LICENSE">{t('legal.sourceLicense')}</a></li>
+          <li><a href={assetLicenses}>{t('legal.assetLicenses')}</a></li>
+          <li><a href={base + 'dependencies.md'}>{t('legal.dependencyList')}</a></li>
+        </ul>
         <h3>{t('legal.fonts')}</h3>
         <p>{t('legal.fontTerms')}</p>
         <ul>

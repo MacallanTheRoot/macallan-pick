@@ -2,6 +2,8 @@
 
 **7 December 2026 · Macallan Pick 1.0.0-rc.1 · Public release gated.**
 
+This report records the earlier technical acceptance. The [initial publication preflight](PUBLICATION_PREFLIGHT.md) records the subsequent MIT decision and current publication status.
+
 The development sprint started at `06a5b40`. The existing publication candidate at `96b1492` had the same tracked tree and one independent root commit. The reviewed application changes are in `fa66d51` and `271c595`. The final documentation commit is the revision containing this report. The final development HEAD, independent publication HEAD and shared tree hash are recorded together in `artifacts/release-v1-final/revisions.txt` after the export, since a commit cannot contain its own hash.
 
 ## Game acceptance

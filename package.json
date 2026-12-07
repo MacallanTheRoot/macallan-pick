@@ -5,7 +5,7 @@
   "author": { "name": "MacallanTheRoot", "url": "https://github.com/MacallanTheRoot" },
   "private": true,
   "type": "module",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "scripts": {
     "artwork:prepare": "node scripts/prepare-artwork.mjs",
     "predev": "npm run artwork:prepare",

@@ -1,11 +1,9 @@
 # Macallan Pick licensing decision
 
-The repository has no root source-code license and the npm metadata declares `UNLICENSED`. The maintainer's decision is pending. This note grants no rights.
+The maintainer selected MIT for Macallan Pick's original source code and technical documentation. The repository carries the standard MIT text with copyright © 2026 MacallanTheRoot, and the npm package and root lockfile metadata declare MIT. [MIT license](../../LICENSE)
 
-If the maintainer wants others to use, modify and redistribute the original code, choose a standard software license after confirming ownership and any contributor grants. MIT is an option for a short permissive license. Apache-2.0 is an option when the maintainer wants explicit patent terms and accepts its notice requirements. If the maintainer wants public source visibility with all rights reserved, document that decision explicitly before publication. The final README should describe the recorded choice accurately.
+The MIT grant covers the original software and documentation. The Macallan Pick branding and logo, original Blender coin artwork and original team emblems have separate terms. Riot Games IP, Valve IP, third-party artwork, fonts, icons and components retain their respective rights and license terms. [Asset permissions](../../ASSET_LICENSES.md)
 
-A software license should identify the original code and documentation it covers. Decide independently how others may use the original logo, coin models, original entrant emblems, synthesized audio and other project artwork. Retain ownership and provenance records for those works. Third-party material must remain subject to its own terms. A root license and asset notices must clearly exclude Valve and Riot artwork from any grant by Macallan Pick.
+The production build includes its dependency notices, including the full React Three Fiber MIT text, the Lucide and shadcn/ui notices, and the SIL Open Font License texts for Barlow Condensed and IBM Plex Mono. [Third-party notices](../../THIRD_PARTY_NOTICES.md)
 
-Preserve the Vite dependency license inventory and bundled notices. The reviewed runtime inventory includes MIT dependencies, Lucide's ISC and MIT terms, shadcn/ui's MIT notice, and the SIL Open Font License notices for Barlow Condensed and IBM Plex Mono. The full React Three Fiber MIT text ships as a standalone file because its package declares the license without bundling the text. Development tools stay outside the hosted distribution. [Third-party notices](../../THIRD_PARTY_NOTICES.md)
-
-The maintainer should record the license, its scope and any separate original-art terms in writing. Apply the corresponding license files and notices only once that decision is made and keep publisher permissions as a separate publication gate.
+Source licensing and the publisher asset review are separate decisions. The copyright holders retain control over the uses described in the asset inventory. [Publication preflight](PUBLICATION_PREFLIGHT.md)

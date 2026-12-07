@@ -21,6 +21,10 @@ Prepared on 7 December 2026 for submission by the maintainer. The project record
 
 The asset inventories identify owners, source URLs, versions and reviewed hashes. The planned source tree includes acquisition metadata for Riot assets. A local production build downloads them and produces a site containing the reviewed copies. The maintainer should ask explicitly about hosted copies, exported graphics, public screenshots and any proposed repository redistribution. [League assets](https://developer.riotgames.com/docs/lol#data-dragon) · [VALORANT assets](https://developer.riotgames.com/docs/valorant#assets) · [Map gallery](https://playvalorant.com/en-us/maps/) · [Asset inventories](../../THIRD_PARTY_NOTICES.md)
 
+## Maintainer declaration for the initial release
+
+The maintainer reports that a temporary website issue prevents Developer Portal registration. The maintainer also considers the game artwork acceptable for publication and has elected to proceed with registration unresolved. These are maintainer declarations. Registration and product audit remain pending, publisher endorsement is none, and monetization is none. The VALORANT gallery asset restriction is a separate publication gate. [Publication preflight](PUBLICATION_PREFLIGHT.md)
+
 ## Demonstration materials
 
 Local screenshots use synthetic entrants, with desktop and mobile coverage under `artifacts/release-v1-final/`. The reviewer packet can include both Riot game home screens, VALORANT's veto and Attack/Defense, League First Selection and both draft modes, and Legal & Credits. See the [release report](RELEASE_V1_FINAL.md) for paths. The README's Classic coin capture contains original project artwork.

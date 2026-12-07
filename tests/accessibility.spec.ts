@@ -128,6 +128,13 @@ test('official art and publisher notices resolve under the production base', asy
       'https://github.com/MacallanTheRoot',
     )
   }
+  const license = page.getByRole('link', { name: 'MIT kaynak kodu lisansı' })
+  const licenseUrl = await license.getAttribute('href')
+  expect(licenseUrl).toMatch(/^\/macallan-pick\/assets\//)
+  const licenseResponse = await page.request.get(licenseUrl!)
+  expect(licenseResponse.ok()).toBe(true)
+  expect(await licenseResponse.text()).toContain('Copyright (c) 2026 MacallanTheRoot')
+  await expect(page.getByRole('link', { name: 'Görsel ve varlık izinleri' })).toBeVisible()
   for (const link of await page.locator('.legal a[href$=".json"]').all()) {
     expect(
       (await page.request.get((await link.getAttribute('href'))!)).ok(),
